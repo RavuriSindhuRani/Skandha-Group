@@ -111,10 +111,15 @@ export default function Navbar({ settings }) {
         <div className="bg-[#000000] border-b border-black py-3 sm:py-3.5">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
             {/* Logo on Left */}
-            <Link to="/" className="flex items-center gap-3 shrink-0" title="Skandha Group">
+            <Link to="/" className="flex items-center gap-3 shrink-0" title="Skandha Groups (skandhagroups)">
               <img
                 src="/assets/skandha_logo_official.png"
-                alt="Skandha Group"
+                alt="Skandha Groups (skandhagroups) Official Logo"
+                width="200"
+                height="72"
+                loading="eager"
+                fetchpriority="high"
+                decoding="sync"
                 className="h-14 sm:h-16 lg:h-18 w-auto object-contain"
               />
             </Link>
@@ -159,6 +164,16 @@ export default function Navbar({ settings }) {
                 }`}
               >
                 Gallery
+              </Link>
+
+              {/* Blogs */}
+              <Link
+                to="/blogs"
+                className={`text-sm font-semibold tracking-wide transition-colors ${
+                  location.pathname.startsWith('/blogs') || location.pathname === '/blog' ? 'text-brand-orange' : 'text-white hover:text-brand-orange'
+                }`}
+              >
+                Blogs
               </Link>
 
               {/* Contact */}
@@ -230,7 +245,11 @@ export default function Navbar({ settings }) {
                 { label: 'Home', path: '/' },
                 { label: 'About Us', path: '/about' },
                 { label: 'Featured Projects', path: '/project' },
+                { label: 'Plots in Kadthal', path: '/kadthal-plots' },
+                { label: 'Srisailam Highway Plots', path: '/srisailam-highway-plots' },
+                { label: 'Sagar Highway Plots', path: '/sagar-highway-plots' },
                 { label: 'Site Gallery', path: '/gallery' },
+                { label: 'Blogs & Insights', path: '/blogs' },
                 { label: 'Contact & Map', path: '/contact' }
               ].map(link => {
                 const isActive = location.pathname === link.path;

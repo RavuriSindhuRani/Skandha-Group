@@ -16,6 +16,12 @@ import {
 } from 'lucide-react';
 import EnquiryModal from '../components/EnquiryModal';
 import AboutLogoCrest from '../components/AboutLogoCrest';
+import SEOHead from '../components/SEOHead';
+import {
+  PAGE_SEO,
+  getOrganizationSchema,
+  getBreadcrumbSchema
+} from '../utils/seoData';
 
 export default function AboutPage({ settings }) {
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
@@ -50,10 +56,43 @@ export default function AboutPage({ settings }) {
 
   return (
     <div className="space-y-20 pb-20">
+      {/* Page-Specific Technical SEO & Schema Injection */}
+      <SEOHead
+        title={PAGE_SEO.about.title}
+        description={PAGE_SEO.about.description}
+        canonical={PAGE_SEO.about.canonical}
+        ogImage={PAGE_SEO.about.ogImage}
+        ogType="website"
+        robots="index, follow"
+        schema={[
+          getOrganizationSchema(),
+          getBreadcrumbSchema(PAGE_SEO.about.breadcrumbs)
+        ]}
+      />
+
       {/* ========================================================== */}
       {/* 1. LUXURY CREST HERO BANNER (MATCHING REFERENCE IMAGE)     */}
       {/* ========================================================== */}
       <AboutLogoCrest isBanner={true} showBadge={true} />
+
+      {/* ========================================================== */}
+      {/* 1B. PRIMARY H1 & COMPANY OVERVIEW                          */}
+      {/* ========================================================== */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-2">
+        <div className="max-w-3xl mx-auto space-y-3">
+          <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-widest text-brand-orange">
+            <span className="w-3.5 h-3.5 bg-brand-orange rounded-sm inline-block shadow-sm" />
+            <span>TRUSTED PLOTTED LAND DEVELOPER</span>
+          </div>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
+            About Skandha Groups (skandhagroups) &ndash; Real Estate Development
+          </h1>
+          <div className="w-32 h-[2px] bg-brand-orange mx-auto" />
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-light pt-2">
+            With 5+ years of plotted development excellence, 2.5K+ acres developed, and over 25,000 satisfied land investors across Hyderabad, Skandha Groups (skandhagroups / skandhagroups.co.in) is a trusted plotted community developer in Telangana. We specialize in legally compliant, DTCP and TS RERA sanctioned open plots in Kadthal along Sri Sailam Highway, adjoining the Telangana Future City growth corridor. Explore our <Link to="/projects" className="text-brand-orange font-semibold hover:underline">residential projects</Link> or <Link to="/contact" className="text-brand-orange font-semibold hover:underline">get in touch</Link> with our property advisors.
+          </p>
+        </div>
+      </section>
 
       {/* ========================================================== */}
       {/* 2. VISION & MISSION WITH IMAGE COLLAGE                     */}
@@ -75,14 +114,22 @@ export default function AboutPage({ settings }) {
                 <div className="col-span-3 rounded-lg overflow-hidden shadow-md border-2 border-white bg-slate-100">
                   <img
                     src="/assets/about_arch_detail.webp"
-                    alt="Modern Villa Architecture"
+                    alt="Modern Villa Architecture Detail in Kadthal"
+                    width="240"
+                    height="144"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-28 sm:h-36 object-cover"
                   />
                 </div>
                 <div className="col-span-5 rounded-lg overflow-hidden shadow-md border-2 border-white bg-slate-100">
                   <img
                     src="/assets/about_terrace_garden.webp"
-                    alt="Terrace Garden Pergola"
+                    alt="Terrace Garden Pergola at Brundavanam Gated Community"
+                    width="400"
+                    height="144"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-28 sm:h-36 object-cover"
                   />
                 </div>
@@ -100,7 +147,11 @@ export default function AboutPage({ settings }) {
               <div className="rounded-xl overflow-hidden shadow-xl border-4 border-white bg-slate-100">
                 <img
                   src="/assets/about_venture_entrance.webp"
-                  alt="Skandha Group Grand Entrance Boulevard"
+                  alt="Skandha Group Brundavanam Grand Entrance Boulevard in Kadthal"
+                  width="800"
+                  height="288"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-56 sm:h-72 object-cover object-center"
                 />
               </div>
@@ -161,17 +212,23 @@ export default function AboutPage({ settings }) {
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-light">
-                Skandha Group specializes in delivering DTCP approved open plots in Kadthal along the high-growth Sri Sailam Highway and Sagar Highway corridors, strategically aligned with the Telangana Future City growth belt.
+                Skandha Group specializes in delivering DTCP approved open plots in Kadthal along the high-growth Sri Sailam Highway and Sagar Highway corridors, strategically aligned with the Telangana Future City growth belt. Our real estate development approach centers on 100% legal transparency, clear titles, DTCP &amp; TS RERA approvals, complete underground physical infrastructure, and on-site surveyed boundary demarcations ready for instant spot registration.
               </p>
 
-              <div>
-                <button
-                  onClick={() => setIsEnquiryOpen(true)}
-                  className="bg-brand-orange hover:bg-orange-600 active:scale-95 text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-8 py-4 rounded-md shadow-lg shadow-orange-500/25 transition-all inline-flex items-center gap-2 cursor-pointer"
+              <div className="flex flex-wrap items-center gap-3">
+                <Link
+                  to="/projects"
+                  className="bg-brand-orange hover:bg-orange-600 active:scale-95 text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-7 py-3.5 rounded-md shadow-lg shadow-orange-500/25 transition-all inline-flex items-center gap-2"
                 >
-                  <span>Explore Ventures</span>
+                  <span>Explore Brundavanam Plots</span>
                   <ArrowRight className="w-4 h-4" />
-                </button>
+                </Link>
+                <Link
+                  to="/contact"
+                  className="border border-slate-300 hover:border-brand-orange text-slate-800 hover:text-brand-orange font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 rounded-md transition-all"
+                >
+                  <span>Contact Our Office</span>
+                </Link>
               </div>
             </div>
 
@@ -252,7 +309,11 @@ export default function AboutPage({ settings }) {
               <div className="bg-black px-4 py-2.5 rounded-xl inline-block shadow-sm">
                 <img
                   src="/assets/skandha_logo_official.png"
-                  alt="Skandha Group"
+                  alt="Skandha Group Official Logo"
+                  width="160"
+                  height="44"
+                  loading="lazy"
+                  decoding="async"
                   className="h-11 w-auto object-contain"
                 />
               </div>

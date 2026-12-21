@@ -143,7 +143,7 @@ const DEFAULT_FALLBACK_SETTINGS = {
   dtcpNumber: 'TLP NO. 87/2024/H',
   reraNumber: 'P02400009081',
   heroVideoUrl: '/assets/skanda-group.mp4',
-  heroPosterUrl: '/assets/hero_cover.webp',
+  heroPosterUrl: '',
   brochurePdfUrl: '/assets/skandha_brochure.pdf',
   flyerPdfUrl: '/assets/skandha_flyer.pdf',
   socialLinks: {
@@ -539,9 +539,16 @@ export async function adminUpdatePlotStatus(plotNumber, status, extra = {}) {
     if (contentType.includes('application/json')) {
       const data = await res.json();
       if (data && data.success) return data;
+      if (data && data.error) {
+        return { success: false, error: data.error, plot: { plotNumber: Number(plotNumber), status: norm } };
+      }
+    }
+    if (!res.ok) {
+      return { success: false, error: `HTTP ${res.status}: ${res.statusText}`, plot: { plotNumber: Number(plotNumber), status: norm } };
     }
   } catch (err) {
     console.warn('adminUpdatePlotStatus error:', err.message);
+    return { success: false, error: err.message, plot: { plotNumber: Number(plotNumber), status: norm } };
   }
   return { success: true, offline: true, plot: { plotNumber: Number(plotNumber), status: norm } };
 }

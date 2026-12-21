@@ -161,7 +161,7 @@ const Layout2DView = React.forwardRef(function Layout2DView({
         }).addTo(staticGroup);
 
       } else if (isArterial) {
-        // White Dashed Centerline for 60ft Arterial Road
+        // White Dashed Centerline
         const [p0, p1, p2, p3] = road.polygon;
         const midLeft = localToLatLng((p0[0] + p3[0]) / 2, (p0[1] + p3[1]) / 2);
         const midRight = localToLatLng((p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2);
@@ -375,59 +375,7 @@ const Layout2DView = React.forwardRef(function Layout2DView({
     }
 
     // --- (B) ROAD LABELS (Bounded to asphalt geometry & curb margins) ---
-    // 1. Proposed 60'-0" Wide Arterial Road
-    const ptTop60 = map.latLngToLayerPoint(localToLatLng(-9, -52));
-    const ptBottom60 = map.latLngToLayerPoint(localToLatLng(-9, -42));
-    const h60 = Math.abs(ptBottom60.y - ptTop60.y);
-    const ptLeft60 = map.latLngToLayerPoint(localToLatLng(-88, -47));
-    const ptRight60 = map.latLngToLayerPoint(localToLatLng(70, -47));
-    const w60 = Math.abs(ptRight60.x - ptLeft60.x);
-
-    if (h60 >= 11) {
-      const labelW60 = Math.min(Math.floor(w60 * 0.85), 280);
-      const labelH60 = Math.max(Math.floor(h60 * 0.82), 8);
-
-      let text60 = "PROP. 60'-0\" WIDE ROAD";
-      let font60 = '8px';
-      if (h60 < 18) {
-        text60 = "60' ROAD";
-        font60 = '6px';
-      } else if (h60 < 26) {
-        text60 = "PROP. 60'-0\" WIDE ROAD";
-        font60 = '7px';
-      }
-
-      const r60Icon = L.divIcon({
-        className: 'r60-road-label',
-        html: `
-          <div style="
-            width: ${labelW60}px;
-            height: ${labelH60}px;
-            max-width: ${labelW60}px;
-            max-height: ${labelH60}px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            white-space: nowrap;
-            text-overflow: ellipsis;
-            color: #F8FAFC;
-            font-size: ${font60};
-            font-weight: 800;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-            text-shadow: 0 1px 3px rgba(0,0,0,0.95);
-            pointer-events: none;
-            user-select: none;
-          ">${text60}</div>
-        `,
-        iconSize: [labelW60, labelH60],
-        iconAnchor: [labelW60 / 2, labelH60 / 2]
-      });
-      L.marker(localToLatLng(-9, -47), { icon: r60Icon, interactive: false }).addTo(annotationsGroup);
-    }
-
-    // 2. Proposed 33'-0" Central Boulevard (Internal Main Road)
+    // 1. Proposed 33'-0" Central Boulevard (Internal Main Road)
     const ptTop33 = map.latLngToLayerPoint(localToLatLng(-12.5, -3));
     const ptBottom33 = map.latLngToLayerPoint(localToLatLng(-12.5, 4));
     const h33 = Math.abs(ptBottom33.y - ptTop33.y);
@@ -535,9 +483,9 @@ const Layout2DView = React.forwardRef(function Layout2DView({
       L.marker(localToLatLng(-32.5, -22.5), { icon: parkRoadLabel, interactive: false }).addTo(annotationsGroup);
     }
 
-    // 5. Venture Approach & Entrance Portal (North-East 60' Road junction, completely clear of all plots)
+    // 5. Venture Approach & Entrance Portal (East 33' Road, completely clear of all plots)
     if (currentZoom >= 18.6) {
-      const entranceGeo = localToLatLng(73.5, -47);
+      const entranceGeo = localToLatLng(73.5, -38);
       const archIcon = L.divIcon({
         className: 'entrance-arch-icon',
         html: `
@@ -809,32 +757,12 @@ const Layout2DView = React.forwardRef(function Layout2DView({
         id: 'east-n',
         color: '#FFFFFF',
         start: [73.5, 65],
-        end: [73.5, -50],
+        end: [73.5, -40],
         heading: 270, // Northbound
         speed: 0.0032,
         offset: 0.48
       },
-      // 3. Royal Blue Sedan: 60ft Road (Eastbound towards Maisigandi Temple)
-      {
-        id: 'r60-e',
-        color: '#2563EB',
-        start: [-88, -44.5],
-        end: [75, -44.5],
-        heading: 0, // Eastbound
-        speed: 0.0022,
-        offset: 0.15
-      },
-      // 4. Midnight Slate Car: 60ft Road (Westbound from Maisigandi Temple)
-      {
-        id: 'r60-w',
-        color: '#1E293B',
-        start: [75, -49.5],
-        end: [-88, -49.5],
-        heading: 180, // Westbound
-        speed: 0.0024,
-        offset: 0.62
-      },
-      // 5. Golden Amber Sedan: 33ft Central Boulevard (Eastbound Lane)
+      // 3. Golden Amber Sedan: 33ft Central Boulevard (Eastbound Lane)
       {
         id: 'r33-e',
         color: '#D97706',

@@ -1,19 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- 1. Homepage -->
   <url>
     <loc>https://skandhagroups.co.in/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://skandhagroups.co.in/assets/hero_cover.webp</image:loc>
-      <image:title>Skandha Group DTCP Approved Open Plots in Kadthal, Sri Sailam Highway near Future City</image:title>
+      <image:title>Skandha Groups - DTCP Approved Plots in Future City</image:title>
     </image:image>
   </url>
+
+  <!-- 2. Kadthal Open Plots -->
   <url>
-    <loc>https://skandhagroups.co.in/plots</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://skandhagroups.co.in/kadthal-plots/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/about_venture_entrance.webp</image:loc>
+      <image:title>DTCP Approved Plots in Kadthal - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 3. Srisailam Highway Plots -->
+  <url>
+    <loc>https://skandhagroups.co.in/srisailam-highway-plots/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/project_hero_bg.webp</image:loc>
+      <image:title>Open Plots on Srisailam Highway - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 4. Sagar Highway Plots -->
+  <url>
+    <loc>https://skandhagroups.co.in/sagar-highway-plots/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/about_terrace_garden.webp</image:loc>
+      <image:title>Plots on Sagar Highway Hyderabad - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 4b. Open Plots in Kadthal -->
+  <url>
+    <loc>https://skandhagroups.co.in/open-plots-in-kadthal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/about_venture_entrance.webp</image:loc>
+      <image:title>Open Plots in Kadthal - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 4c. Open Plots Near Future City -->
+  <url>
+    <loc>https://skandhagroups.co.in/open-plots-near-future-city/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/brundavanam_boulevard.webp</image:loc>
+      <image:title>Open Plots Near Future City Hyderabad - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 4d. Plots on Srisailam Highway -->
+  <url>
+    <loc>https://skandhagroups.co.in/plots-on-srisailam-highway/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/project_hero_bg.webp</image:loc>
+      <image:title>Plots on Srisailam Highway NH-765 - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 4e. DTCP Approved Plots Hyderabad -->
+  <url>
+    <loc>https://skandhagroups.co.in/dtcp-approved-plots-hyderabad/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/brundavanam_maisigandi_temple.webp</image:loc>
+      <image:title>DTCP Approved Plots Hyderabad - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 4f. Brundavanam Kadthal -->
+  <url>
+    <loc>https://skandhagroups.co.in/brundavanam-kadthal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/project_hero_bg.webp</image:loc>
+      <image:title>Brundavanam Kadthal - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 5. Interactive Plot Layout -->
+  <url>
+    <loc>https://skandhagroups.co.in/plots/</loc>
+    <lastmod>2026-11-08</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -21,9 +121,11 @@
       <image:title>Interactive 2D and 3D Master Layout of Brundavanam Open Plots in Kadthal</image:title>
     </image:image>
   </url>
+
+  <!-- 6. Projects -->
   <url>
-    <loc>https://skandhagroups.co.in/project</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://skandhagroups.co.in/projects/</loc>
+    <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -31,30 +133,121 @@
       <image:title>Brundavanam Project Overview - DTCP and TS RERA Sanctioned Gated Estate</image:title>
     </image:image>
   </url>
+
+  <!-- 7. About Us -->
   <url>
-    <loc>https://skandhagroups.co.in/about</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://skandhagroups.co.in/about/</loc>
+    <lastmod>2026-11-08</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
     <image:image>
       <image:loc>https://skandhagroups.co.in/assets/about_venture_entrance.webp</image:loc>
-      <image:title>About Skandha Group - 5 Years of Trusted Plotted Real Estate</image:title>
+      <image:title>About Skandha Group - Trusted Real Estate Developer Hyderabad</image:title>
     </image:image>
   </url>
+
+  <!-- 8. Gallery -->
   <url>
-    <loc>https://skandhagroups.co.in/gallery</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://skandhagroups.co.in/gallery/</loc>
+    <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
+    <priority>0.80</priority>
     <image:image>
       <image:loc>https://skandhagroups.co.in/assets/gallery_1.webp</image:loc>
       <image:title>Brundavanam Kadthal Site Development Photos</image:title>
     </image:image>
   </url>
+
+  <!-- 9. Blogs Index -->
   <url>
-    <loc>https://skandhagroups.co.in/contact</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://skandhagroups.co.in/blogs/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/brundavanam_boulevard.webp</image:loc>
+      <image:title>Skandha Group Real Estate Blogs and Research</image:title>
+    </image:image>
+  </url>
+
+  <!-- 10. Invest Telangana Global Summit 2026 Wrap-Up Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/bharat_future_city_summit_venue.jpg</image:loc>
+      <image:title>Invest Telangana Global Summit 2026 Wrap-Up: ₹9.70 Lakh Crore Commitments - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 11. Invest Telangana Global Summit 2026 Day 1 at Bharat Future City Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/telangana_future_city_master_plan.jpg</image:loc>
+      <image:title>Invest Telangana Global Summit 2026 Day 1 at Bharat Future City - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 11. Telangana Rising Global Summit 2026 Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/telangana-rising-global-summit-2026-future-city/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/telangana_rising_global_summit_2026.jpg</image:loc>
+      <image:title>Telangana Rising Global Summit 2026 at Bharat Future City - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 11. Telangana Future City Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/telangana-future-city-kadthal-impact/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/telangana_future_city_master_plan.jpg</image:loc>
+      <image:title>Telangana Future City Master Plan Ready - Skandha Group</image:title>
+    </image:image>
+  </url>
+
+  <!-- 12. Srisailam Highway Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/srisailam-highway-real-estate-investment/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/brundavanam_boulevard.webp</image:loc>
+      <image:title>Srisailam Highway NH-765 Real Estate Investment Guide</image:title>
+    </image:image>
+  </url>
+
+  <!-- 13. Kadthal Residential Plots Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/kadthal-residential-open-plots-guide/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/brundavanam_maisigandi_temple.webp</image:loc>
+      <image:title>Kadthal Residential Open Plots Guide and Maisigandi Temple Corridor</image:title>
+    </image:image>
+  </url>
+
+  <!-- 14. Contact -->
+  <url>
+    <loc>https://skandhagroups.co.in/contact/</loc>
+    <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
+
 </urlset>

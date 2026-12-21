@@ -4,6 +4,17 @@
 
 DirectoryIndex index.html index.php
 
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType text/css .css
+  AddType image/x-icon .ico
+  AddType image/png .png
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType application/manifest+json .webmanifest
+  AddType video/mp4 .mp4
+</IfModule>
+
 # Prevent Directory Browsing (Prevents 403 Forbidden on directory roots)
 Options -Indexes
 
@@ -15,6 +26,15 @@ Options +FollowSymLinks
   RewriteEngine On
   RewriteBase /
   
+  # 0. Force HTTPS 301 Permanent Redirect (Crucial for Google SERP Favicon & Security)
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # 0b. Enforce Primary Canonical Domain (www to non-www 301 Permanent Redirect)
+  RewriteCond %{HTTP_HOST} ^www\.skandhagroups\.co\.in$ [NC]
+  RewriteRule ^(.*)$ https://skandhagroups.co.in/$1 [L,R=301]
+
   # 1. Route all /api/* requests directly to the native Hostinger PHP API engine
   RewriteRule ^api/?(.*)$ api/index.php [QSA,L]
 
@@ -23,7 +43,19 @@ Options +FollowSymLinks
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # 3. Route all SPA URLs (e.g. /plots, /project, /gallery, /about, /contact, /admin) to index.html
+  # 3. Fallback for hashed JS bundles: serve index.js (valid JS) instead of rewriting to index.html (MIME error fix)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^assets/index-.*\.js$ assets/index.js [L]
+
+  # 4. Fallback for hashed CSS bundles: serve index.css instead of rewriting to index.html
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^assets/index-.*\.css$ assets/index.css [L]
+
+  # 5. Never rewrite static asset files (/assets/* or common static extensions) to index.html
+  RewriteCond %{REQUEST_URI} !^/assets/
+  RewriteCond %{REQUEST_URI} !\.(js|mjs|cjs|css|png|jpg|jpeg|gif|svg|ico|webp|woff|woff2|ttf|eot|json|map|pdf|mp4)$ [NC]
+
+  # 6. Route all SPA URLs (e.g. /plots, /project, /gallery, /about, /contact, /admin) to index.html
   RewriteRule ^ index.html [L]
 </IfModule>
 
@@ -41,10 +73,20 @@ Options +FollowSymLinks
   Header set Expires "0"
 </FilesMatch>
 
-# Security Headers
+# Allow Public Access to Favicons, Manifests, and Sitemaps from all Search Engine Crawlers
+<FilesMatch "\.(ico|png|svg|webp|webmanifest|xml)$">
+  Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
+
+# Security & SEO Robots Protection Headers
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-XSS-Protection "1; mode=block"
+
+  # Enforce HTTP header noindex for admin portal and backend APIs
+  <If "%{REQUEST_URI} =~ m#^/(admin|api)#">
+    Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+  </If>
 </IfModule>
 
 # Caching for Production Assets

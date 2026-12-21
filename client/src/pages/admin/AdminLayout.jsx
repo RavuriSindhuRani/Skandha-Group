@@ -17,6 +17,7 @@ import {
   Home,
   Clock
 } from 'lucide-react';
+import SEOHead from '../../components/SEOHead';
 
 export default function AdminLayout() {
   const { adminUser, logout, remainingSeconds } = useAuth();
@@ -70,6 +71,12 @@ export default function AdminLayout() {
 
   return (
     <div className="min-h-screen bg-slate-100 flex">
+      <SEOHead
+        title="Admin Portal | Skandha Group"
+        description="Private administrative portal for Skandha Group."
+        canonical="https://skandhagroups.co.in/admin/"
+        robots="noindex, nofollow, noarchive"
+      />
       {/* Mobile Backdrop */}
       {sidebarOpen && (
         <div

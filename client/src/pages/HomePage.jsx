@@ -10,6 +10,13 @@ import {
 } from '../api/client';
 import EnquiryModal from '../components/EnquiryModal';
 import Lightbox from '../components/Lightbox';
+import SEOHead from '../components/SEOHead';
+import {
+  PAGE_SEO,
+  getOrganizationSchema,
+  getWebSiteSchema,
+  getFaqSchema
+} from '../utils/seoData';
 
 export default function HomePage() {
   const [settings, setSettings] = useState(null);
@@ -20,7 +27,6 @@ export default function HomePage() {
   const [activeProjectId, setActiveProjectId] = useState(2);
   const [testimonialSlide, setTestimonialSlide] = useState(0);
   const [openFaq, setOpenFaq] = useState(0);
-  const [videoError, setVideoError] = useState(false);
 
   // Book a Site Visit Form State
   const [siteVisitForm, setSiteVisitForm] = useState({ name: '', phone: '', email: '' });
@@ -66,51 +72,60 @@ export default function HomePage() {
 
   return (
   <div className="pb-20 overflow-hidden bg-[#000000] text-slate-100 relative">
+    {/* Page-Specific Technical SEO & Schema Injection */}
+    <SEOHead
+      title={PAGE_SEO.home.title}
+      description={PAGE_SEO.home.description}
+      canonical={PAGE_SEO.home.canonical}
+      ogImage={PAGE_SEO.home.ogImage}
+      ogType="website"
+      robots="index, follow"
+      schema={[
+        getOrganizationSchema(),
+        getWebSiteSchema(),
+        getFaqSchema()
+      ]}
+    />
 
-    {/* HERO SECTION - VIDEO WITH DUAL SOURCE & SMOOTH COVER FALLBACK */}
+    {/* HERO SECTION - VIDEO ONLY (Strictly No Photo/Poster) */}
     <section className="relative w-full overflow-hidden bg-black aspect-[16/9] min-h-[440px] max-h-[82vh] flex items-end">
-      {/* Full-Width Background Video */}
+      {/* Full-Width Background Video Only */}
       <div className="absolute inset-0 z-0 bg-black">
-        {!videoError ? (
-          <video
-            key={settings?.heroVideoUrl || "/assets/skanda-group.mp4"}
-            ref={(el) => {
-              if (el) {
-                el.defaultMuted = true;
-                el.muted = true;
+        <video
+          key={settings?.heroVideoUrl || "/assets/skanda-group.mp4"}
+          ref={(el) => {
+            if (el) {
+              el.defaultMuted = true;
+              el.muted = true;
+              el.playsInline = true;
+              const startPlay = () => {
                 const p = el.play();
                 if (p !== undefined) p.catch(() => {});
-              }
-            }}
-            poster="/assets/hero_cover.webp"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            onError={() => setVideoError(true)}
-            className="w-full h-full object-cover object-[center_25%]"
-          >
-            {/* Primary: configured video URL or local asset */}
-            <source
-              src={settings?.heroVideoUrl || "/assets/skanda-group.mp4"}
-              type="video/mp4"
-            />
-            {/* Fallback Cloud Stream: direct Hostinger production video */}
-            <source
-              src="https://skandhagroups.co.in/assets/skanda-group.mp4"
-              type="video/mp4"
-            />
-          </video>
-        ) : (
-          <img
-            src="/assets/hero_cover.webp"
-            alt="Skandha Group Real Estate Developer Hyderabad"
-            className="w-full h-full object-cover object-[center_25%]"
-            loading="eager"
-            fetchPriority="high"
+              };
+              startPlay();
+              el.addEventListener('loadedmetadata', startPlay, { once: true });
+              el.addEventListener('canplay', startPlay, { once: true });
+            }
+          }}
+          autoPlay
+          muted
+          loop
+          playsInline
+          webkit-playsinline="true"
+          preload="auto"
+          className="w-full h-full object-cover object-[center_25%]"
+        >
+          {/* Primary local asset or configured URL */}
+          <source
+            src={settings?.heroVideoUrl || "/assets/skanda-group.mp4"}
+            type="video/mp4"
           />
-        )}
+          {/* Direct production stream */}
+          <source
+            src="https://skandhagroups.co.in/assets/skanda-group.mp4"
+            type="video/mp4"
+          />
+        </video>
 
         {/* Bottom Gradient */}
         <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-black/85 via-black/20 to-transparent pointer-events-none" />
@@ -129,6 +144,10 @@ export default function HomePage() {
               <img
                 src="/assets/feature_icon_handshake.png"
                 alt="5 years of Trusted Real Estate Excellence"
+                width="48"
+                height="48"
+                loading="lazy"
+                decoding="async"
                 className="w-12 h-12 object-contain"
               />
             </div>
@@ -148,15 +167,19 @@ export default function HomePage() {
               <img
                 src="/assets/feature_icon_map.png"
                 alt="Prime Locations for Future Growth"
+                width="48"
+                height="48"
+                loading="lazy"
+                decoding="async"
                 className="w-12 h-12 object-contain"
               />
             </div>
             <div className="space-y-1.5 text-white">
               <h3 className="font-serif font-bold text-lg sm:text-xl text-white leading-tight feature-ribbon-title">
-                Prime Sri Sailam &amp; Future City Growth
+                Prime Srisailam &amp; Future City Growth
               </h3>
               <p className="text-xs sm:text-sm text-white/95 leading-relaxed feature-ribbon-text">
-                Invest in DTCP approved open plots in Kadthal strategically situated on Sri Sailam Highway with swift connectivity to Sagar Highway &amp; Telangana Future City.
+                Invest in DTCP approved open plots in Kadthal strategically situated on Srisailam Highway with swift connectivity to Sagar Highway &amp; Telangana Future City.
               </p>
             </div>
           </div>
@@ -167,6 +190,10 @@ export default function HomePage() {
               <img
                 src="/assets/feature_icon_tailored.png"
                 alt="Tailored to Your Needs"
+                width="48"
+                height="48"
+                loading="lazy"
+                decoding="async"
                 className="w-12 h-12 object-contain"
               />
             </div>
@@ -190,16 +217,25 @@ export default function HomePage() {
       {/* ========================================================== */}
       <section id="projects" className="bg-[#000000] text-white py-2 sm:py-4 scroll-mt-20 border-b border-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Section Heading: Skandha Group */}
-          <div className="text-center mb-5 sm:mb-6">
-            <div className="inline-flex items-center justify-center gap-2.5 text-xs sm:text-sm font-bold uppercase tracking-widest text-white">
+          {/* Main Primary H1 & Skandha Group Introduction */}
+          <div className="text-center max-w-4xl mx-auto mb-8 sm:mb-10 space-y-3">
+            <div className="inline-flex items-center justify-center gap-2.5 text-xs sm:text-sm font-bold uppercase tracking-widest text-brand-orange">
               <span className="w-3.5 h-3.5 bg-brand-orange rounded-sm inline-block shadow-sm" />
-              <h2 className="font-bold tracking-widest uppercase">
-                SKANDHA GROUP
-              </h2>
+              <span className="font-bold tracking-widest uppercase text-white">
+                SKANDHA GROUPS (SKANDHAGROUPS) REAL ESTATE
+              </span>
             </div>
+
+            <h1 className="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
+              Premium Residential Open Plots in Kadthal, Hyderabad
+            </h1>
+
             {/* Orange horizontal accent rule matching Reference */}
             <div className="w-40 sm:w-52 h-[2px] bg-brand-orange mx-auto mt-2" />
+
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pt-2 max-w-3xl mx-auto">
+              Skandha Groups (skandhagroups.co.in) is a trusted real estate developer specializing in DTCP approved open plots in Kadthal near Hyderabad. Strategically located along the high-growth Srisailam Highway (NH 765) with seamless connectivity to Sagar Highway and the upcoming Telangana Future City, our flagship project <Link to="/projects" className="text-brand-orange hover:underline font-semibold">Brundavanam</Link> offers 100% Vasthu-compliant residential plots with 40&apos; &amp; 33&apos; BT roads, underground infrastructure, and immediate spot registrations. Learn more <Link to="/about" className="text-brand-orange hover:underline font-semibold">about Skandha Group</Link> or <Link to="/contact" className="text-brand-orange hover:underline font-semibold">contact our plot advisors</Link> for site visits.
+            </p>
           </div>
 
           {/* 6 Cards Grid: Exactly 6 distinct unique Skandha Group development visuals */}
@@ -213,7 +249,7 @@ export default function HomePage() {
               },
               {
                 id: 2,
-                name: 'Sri Sailam & Sagar Highway Corridors',
+                name: 'Srisailam & Sagar Highway Corridors',
                 image: '/assets/brundavanam_boulevard.webp',
                 link: '/about'
               },
@@ -258,6 +294,10 @@ export default function HomePage() {
                     <img
                       src={proj.image}
                       alt={proj.name}
+                      width="600"
+                      height="375"
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover transform group-hover:scale-106 transition-transform duration-700 ease-out"
                     />
                     {/* Subtle Ambient Hover Overlay */}
@@ -293,7 +333,11 @@ export default function HomePage() {
               <div className="h-14 sm:h-16 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
                 <img
                   src="/assets/counter_icon_excellence.svg"
-                  alt="5+ Years of Excellence"
+                  alt="5+ Years of Real Estate Excellence"
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  decoding="async"
                   className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
                 />
               </div>
@@ -307,7 +351,11 @@ export default function HomePage() {
               <div className="h-14 sm:h-16 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
                 <img
                   src="/assets/counter_icon_customers.svg"
-                  alt="25k + Happy Customers"
+                  alt="25k + Happy Customers in Hyderabad"
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  decoding="async"
                   className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
                 />
               </div>
@@ -321,7 +369,11 @@ export default function HomePage() {
               <div className="h-14 sm:h-16 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
                 <img
                   src="/assets/counter_icon_acres.webp"
-                  alt="2.50K Acres Developed"
+                  alt="2.50K Acres Plotted Land Developed"
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  decoding="async"
                   className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
                 />
               </div>
@@ -335,7 +387,11 @@ export default function HomePage() {
               <div className="h-14 sm:h-16 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
                 <img
                   src="/assets/counter_icon_compliance.svg"
-                  alt="100% Legal Compliance"
+                  alt="100% Legal Compliance DTCP and TS RERA"
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  decoding="async"
                   className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
                 />
               </div>
@@ -360,7 +416,11 @@ export default function HomePage() {
               <div className="relative rounded-2xl overflow-hidden bg-black border border-slate-800/80 shadow-2xl flex items-center justify-center aspect-[16/10] sm:aspect-video lg:aspect-[16/10]">
                 <img
                   src="/assets/luxury_villa_day.webp"
-                  alt="Skandha Group Luxury Plotted Community"
+                  alt="Skandha Group Luxury Plotted Community in Kadthal"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
 
@@ -395,22 +455,28 @@ export default function HomePage() {
 
               {/* Heading */}
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-                We Provide The Beauty of Your Home
+                About Skandha Group &ndash; Trusted Plotted Developer in Hyderabad
               </h2>
 
               {/* Paragraph */}
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                Skandha Group is a trusted pioneer in real estate, specializing in DTCP approved open plots in Kadthal along the high-growth Sri Sailam Highway and Sagar Highway corridors. Located adjacent to the landmark Telangana Future City development, our gated ventures offer 100% Vasthu compliance, clear title deeds, modern infrastructure, and exceptional capital appreciation for homeowners and smart investors.
+                Skandha Group is a trusted pioneer in Hyderabad real estate development, delivering DTCP approved open plots in Kadthal along the high-growth Srisailam Highway and Sagar Highway corridors. Located adjacent to the landmark Telangana Future City development, our gated residential ventures offer 100% Vasthu compliance, clear legal titles, modern underground infrastructure, and exceptional capital appreciation for homeowners and long-term land investors.
               </p>
 
-              {/* Action Button (Right-side play button removed as requested) */}
-              <div className="pt-2">
+              {/* Action Button */}
+              <div className="pt-2 flex flex-wrap items-center gap-3">
                 <Link
                   to="/about"
                   className="inline-flex items-center justify-center gap-2.5 bg-brand-orange hover:bg-orange-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-7 sm:px-8 py-3.5 sm:py-4 rounded-md shadow-lg shadow-orange-500/25 transition-all transform hover:-translate-y-0.5"
                 >
-                  <span>about more</span>
+                  <span>Explore Developer Profile</span>
                   <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  to="/projects"
+                  className="inline-flex items-center justify-center gap-2 text-slate-300 hover:text-white border border-slate-700 hover:border-brand-orange font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 sm:py-4 rounded-md transition-all"
+                >
+                  <span>View Projects</span>
                 </Link>
               </div>
             </div>
@@ -447,7 +513,7 @@ export default function HomePage() {
 
               {/* Heading */}
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-                Why Choose Skandha Group?
+                Why Choose Skandha Group for Open Plots in Kadthal?
               </h2>
 
               {/* Icon List Points */}
@@ -478,6 +544,10 @@ export default function HomePage() {
                 <img
                   src="/assets/villa_twilight_lighting.webp"
                   alt="Skandha Group Signature Villa Architecture"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
                 <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300 pointer-events-none" />
@@ -501,7 +571,7 @@ export default function HomePage() {
               <span>STRATEGIC GROWTH CORRIDOR</span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-              Kadthal: Junction of Sri Sailam Highway, Sagar Highway &amp; Future City
+              Kadthal: Junction of Srisailam Highway, Sagar Highway &amp; Future City
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
               Explore DTCP approved open plots in Kadthal by Skandha Group, perfectly positioned at Hyderabad's highest-growth nexus with unhindered highway connectivity and world-class infrastructure.
@@ -514,9 +584,9 @@ export default function HomePage() {
               <div className="w-12 h-12 rounded-xl bg-brand-orange/10 border border-brand-orange/30 flex items-center justify-center text-brand-orange group-hover:scale-105 transition-transform">
                 <span className="font-bold text-lg">01</span>
               </div>
-              <h3 className="font-serif font-bold text-lg text-white">Sri Sailam Highway (NH 765)</h3>
+              <h3 className="font-serif font-bold text-lg text-white">Srisailam Highway (NH 765)</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Direct frontage along the 4-lane Sri Sailam Highway. Just 25 minutes from Rajiv Gandhi International Airport (RGIA Shamshabad) and Outer Ring Road (ORR Exit 14).
+                Direct frontage along the 4-lane Srisailam Highway. Just 25 minutes from Rajiv Gandhi International Airport (RGIA Shamshabad) and Outer Ring Road (ORR Exit 14).
               </p>
             </div>
 
@@ -558,14 +628,14 @@ export default function HomePage() {
                 Frequently Asked Questions &ndash; Open Plots in Kadthal
               </h3>
               <p className="text-xs sm:text-sm text-slate-400 mt-1">
-                Everything you need to know about investing with Skandha Group along Sri Sailam Highway and Sagar Highway
+                Everything you need to know about investing with Skandha Group along Srisailam Highway and Sagar Highway
               </p>
             </div>
 
             {[
               {
                 q: 'Where are Skandha Group open plots located in Kadthal?',
-                a: 'Skandha Group open plots are strategically situated in Kadthal directly along the Sri Sailam Highway (NH 765), near Maisigandi Temple. The project enjoys effortless dual-corridor access connecting Sri Sailam Highway with Sagar Highway and the upcoming Regional Ring Road (RRR).'
+                a: 'Skandha Group open plots are strategically situated in Kadthal directly along the Srisailam Highway (NH 765), near Maisigandi Temple. The project enjoys effortless dual-corridor access connecting Srisailam Highway with Sagar Highway and the upcoming Regional Ring Road (RRR).'
               },
               {
                 q: 'Are the open plots in Kadthal DTCP approved and TS RERA registered?',
@@ -573,7 +643,7 @@ export default function HomePage() {
               },
               {
                 q: 'How does the Telangana Future City impact land value in Kadthal?',
-                a: 'The government-backed Telangana Future City is envisioned as a 30,000-acre Net-Zero Fourth City featuring an AI hub, world-class health city, and global education institutions. Kadthal on Sri Sailam Highway lies right in this growth corridor, driving tremendous land value appreciation for open plots.'
+                a: 'The government-backed Telangana Future City is envisioned as a 30,000-acre Net-Zero Fourth City featuring an AI hub, world-class health city, and global education institutions. Kadthal on Srisailam Highway lies right in this growth corridor, driving tremendous land value appreciation for open plots.'
               },
               {
                 q: 'What infrastructure is provided in Skandha Group open plots in Kadthal?',
@@ -636,7 +706,7 @@ export default function HomePage() {
 
             {/* Title */}
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mt-3">
-              What Our Client Say?
+              What Our Clients Say About Skandha Group
             </h2>
           </div>
 
@@ -777,7 +847,7 @@ export default function HomePage() {
 
                 {/* Office Location Title */}
                 <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight mt-2">
-                  Hastinapuram, Hyderabad
+                  Visit Our Corporate Office in Hastinapuram
                 </h2>
 
                 {/* Exact Company Address */}
@@ -825,7 +895,7 @@ export default function HomePage() {
                   <span className="w-1.5 h-1.5 border border-white rounded-[1px]" />
                 </span>
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-                  Book a site visit
+                  Book a Complimentary Site Visit
                 </h2>
               </div>
 
@@ -898,10 +968,10 @@ export default function HomePage() {
                       {siteVisitLoading ? (
                         <>
                           <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
-                          <span>Sending...</span>
+                          <span>Booking Visit...</span>
                         </>
                       ) : (
-                        <span>Send</span>
+                        <span>Book Complimentary Site Visit</span>
                       )}
                     </button>
                   </>

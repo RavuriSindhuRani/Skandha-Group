@@ -3,6 +3,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 import { adminBootstrap } from '../../api/client';
 import { Lock, Mail, User, ShieldCheck, KeyRound, AlertCircle, Eye, EyeOff, ArrowLeft, Clock } from 'lucide-react';
+import SEOHead from '../../components/SEOHead';
 
 export default function AdminLogin() {
   const { login, sessionExpired } = useAuth();
@@ -70,6 +71,12 @@ export default function AdminLogin() {
 
   return (
     <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4">
+      <SEOHead
+        title="Admin Login | Skandha Group"
+        description="Private administrative login for Skandha Group."
+        canonical="https://skandhagroups.co.in/admin/login/"
+        robots="noindex, nofollow, noarchive"
+      />
       {/* Top Back to Website link */}
       <div className="max-w-md w-full mb-3 flex items-center justify-between px-1">
         <a

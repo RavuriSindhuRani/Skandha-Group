@@ -1,11 +1,27 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   Calendar,
   ExternalLink,
-  Download
+  Download,
+  ShieldCheck,
+  MapPin,
+  CheckCircle2,
+  Trees,
+  Droplets,
+  Navigation,
+  Building,
+  Layers,
+  ArrowRight
 } from 'lucide-react';
 import EnquiryModal from '../components/EnquiryModal';
 import { trackActivityEvent } from '../api/client';
+import SEOHead from '../components/SEOHead';
+import {
+  PAGE_SEO,
+  getProjectPlaceSchema,
+  getBreadcrumbSchema
+} from '../utils/seoData';
 
 export default function ProjectPage() {
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
@@ -41,6 +57,20 @@ export default function ProjectPage() {
 
   return (
     <div className="space-y-16 sm:space-y-20 pb-20 bg-slate-50">
+      {/* Page-Specific Technical SEO & Schema Injection */}
+      <SEOHead
+        title={PAGE_SEO.projects.title}
+        description={PAGE_SEO.projects.description}
+        canonical={PAGE_SEO.projects.canonical}
+        ogImage={PAGE_SEO.projects.ogImage}
+        ogType="website"
+        robots="index, follow"
+        schema={[
+          getProjectPlaceSchema(),
+          getBreadcrumbSchema(PAGE_SEO.projects.breadcrumbs)
+        ]}
+      />
+
       {/* ========================================================== */}
       {/* 1. PANORAMIC HERO BANNER (MATCHING REFERENCE DESIGN)       */}
       {/* ========================================================== */}
@@ -49,7 +79,12 @@ export default function ProjectPage() {
         <div className="absolute inset-0 z-0">
           <img
             src="/assets/project_hero_bg.webp"
-            alt="Skandha Group Brundavanam Aerial Estate"
+            alt="Skandha Group Brundavanam Aerial Estate in Kadthal"
+            width="1920"
+            height="580"
+            loading="eager"
+            fetchpriority="high"
+            decoding="sync"
             className="w-full h-full object-cover object-center"
           />
           {/* Deep Navy/Blue Translucent Gradient Overlay (Matching Reference) */}
@@ -90,19 +125,20 @@ export default function ProjectPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-16 sm:py-20">
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
             <div className="space-y-4 max-w-3xl">
-              {/* Heading with Orange Badge (Exact Reference Layout) */}
-              <div className="flex flex-wrap items-center gap-2.5 sm:gap-4">
-                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight drop-shadow-lg">
-                  Skandha Group
-                </h1>
-                <span className="bg-brand-orange text-white text-2xl sm:text-4xl lg:text-5xl font-extrabold px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-none shadow-xl tracking-tight inline-block">
-                  Brundavanam
-                </span>
+              {/* Eyebrow */}
+              <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-widest text-brand-orange bg-black/60 px-3.5 py-1.5 rounded-sm border border-brand-orange/40 w-fit">
+                <span>SKANDHA GROUP &bull; KADTHAL VENTURE</span>
               </div>
 
+              {/* Suggested Primary H1 Heading */}
+              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight drop-shadow-lg font-serif">
+                Residential Open Plot Projects in Kadthal &ndash;{' '}
+                <span className="text-brand-orange">Brundavanam</span>
+              </h1>
+
               {/* Tagline */}
-              <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-medium tracking-wide drop-shadow max-w-2xl">
-                Transforming Horizons, Securing Generational Wealth Along Srisailam Highway
+              <p className="text-sm sm:text-base lg:text-lg text-slate-200 font-medium tracking-wide drop-shadow max-w-2xl leading-relaxed">
+                Explore Brundavanam by Skandha Group: A premium 10.50-acre gated plotted development offering 96 DTCP and TS RERA approved residential villa plots in Kadthal along Sri Sailam Highway (NH 765), with seamless connectivity to Sagar Highway and Telangana Future City.
               </p>
 
               {/* Action Buttons */}
@@ -218,7 +254,11 @@ export default function ProjectPage() {
             <div className="flex items-center gap-4 p-5 rounded-2xl bg-gradient-to-r from-orange-50 to-white border border-orange-200/80">
               <img
                 src="/assets/dtcp_approved_stamp.svg"
-                alt="DTCP Approved Stamp"
+                alt="DTCP Approved Layout Stamp Kadthal TLP 87/2024/H"
+                width="56"
+                height="56"
+                loading="lazy"
+                decoding="async"
                 className="w-14 h-14 object-contain shrink-0"
               />
               <div>
@@ -237,7 +277,11 @@ export default function ProjectPage() {
             <div className="flex items-center gap-4 p-5 rounded-2xl bg-gradient-to-r from-slate-100 to-white border border-slate-200">
               <img
                 src="/assets/ts_rera_stamp.svg"
-                alt="TS RERA Registration Stamp"
+                alt="TS RERA Approved Registration Stamp PO2400009081"
+                width="56"
+                height="56"
+                loading="lazy"
+                decoding="async"
                 className="w-14 h-14 object-contain shrink-0"
               />
               <div>
@@ -251,6 +295,193 @@ export default function ProjectPage() {
                   Registration ID: PO2400009081
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================== */}
+      {/* 3. VERIFIED AMENITIES & LOCATION HIGHLIGHTS                */}
+      {/* ========================================================== */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        {/* On-Site Plotted Amenities */}
+        <div className="bg-white rounded-3xl border border-slate-200/90 p-6 sm:p-10 shadow-sm space-y-6">
+          <div className="space-y-1">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-brand-orange">
+              <span className="h-px w-6 bg-brand-orange/40" />
+              <span className="w-1.5 h-1.5 rounded-sm bg-brand-orange" />
+              INFRASTRUCTURE EXCELLENCE
+            </div>
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-slate-900">
+              Verified Gated Community Amenities at Brundavanam Kadthal
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 max-w-3xl leading-relaxed">
+              Every amenity at Brundavanam is fully approved under DTCP norms and engineered for enduring quality, high livability, and rapid land value appreciation.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              {
+                title: "40' & 33' BT Roads",
+                desc: 'Heavy-duty blacktop internal boulevards with kerb stones and footpaths for seamless access.',
+                icon: Navigation
+              },
+              {
+                title: 'Ac. 0.758 Central Park',
+                desc: 'Lush landscaped green open park with walking tracks, sit-outs, and children play area.',
+                icon: Trees
+              },
+              {
+                title: 'Grand Entrance Arch',
+                desc: 'Imposing gated architectural entrance with 24/7 security cabin and boundary fencing.',
+                icon: Building
+              },
+              {
+                title: 'Overhead Water Tank',
+                desc: 'High-capacity overhead water reservoir with direct distribution pipelines connected to each plot.',
+                icon: Droplets
+              },
+              {
+                title: 'Underground Drainage',
+                desc: 'Concealed eco-friendly underground sewage and stormwater drainage network.',
+                icon: Layers
+              },
+              {
+                title: 'Avenue Street Lighting',
+                desc: 'Designer LED streetlights with underground electrical cabling throughout the layout.',
+                icon: ShieldCheck
+              },
+              {
+                title: 'Avenue Plantation',
+                desc: 'Lush green avenue plantations and ornamental landscaping along all internal roads.',
+                icon: Trees
+              },
+              {
+                title: '2-Year Free Maintenance',
+                desc: 'Dedicated layout security, water system upkeep, and park maintenance by Skandha Group.',
+                icon: CheckCircle2
+              }
+            ].map((amenity, idx) => {
+              const IconComp = amenity.icon;
+              return (
+                <div
+                  key={idx}
+                  className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-orange/50 hover:bg-white transition-all space-y-2 group"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-orange-100/60 text-brand-orange flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <IconComp className="w-5 h-5" />
+                  </div>
+                  <h3 className="font-bold text-slate-900 text-sm sm:text-base">
+                    {amenity.title}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-relaxed font-light">
+                    {amenity.desc}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Location Advantage & Highway Proximity */}
+        <div className="bg-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl space-y-8">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-b border-slate-800 pb-6">
+            <div className="space-y-1">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-brand-orange">
+                <MapPin className="w-3.5 h-3.5" />
+                <span>STRATEGIC LOCATION ADVANTAGE</span>
+              </div>
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-white">
+                Location Advantages &ndash; Srisailam Highway, Sagar Highway &amp; Future City
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed">
+                Brundavanam in Kadthal is strategically positioned along Telangana&apos;s prime southern growth corridor, offering unhindered connectivity to Hyderabad and landmark industrial developments.
+              </p>
+            </div>
+
+            <div className="flex items-center gap-3 shrink-0">
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-2 bg-brand-orange hover:bg-orange-600 text-white text-xs font-bold uppercase tracking-wider px-5 py-3 rounded-lg shadow-md transition-all"
+              >
+                <span>Book Free Site Visit</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {[
+              {
+                time: '1 Min',
+                title: 'Maisigandi Maisamma Temple',
+                detail: 'Directly adjoining the venture on Sri Sailam Highway (NH 765).'
+              },
+              {
+                time: '10 Mins',
+                title: 'ORR Exit 14 & Regional Ring Road',
+                detail: 'Swift access to Outer Ring Road Exit 14 and upcoming RRR bypass.'
+              },
+              {
+                time: '20 Mins',
+                title: 'RGIA Shamshabad Airport',
+                detail: 'Seamless expressway drive to Rajiv Gandhi International Airport.'
+              },
+              {
+                time: 'Adjacent',
+                title: 'Telangana Future City Corridor',
+                detail: 'Immediate development orbit of the 30,000-acre Net-Zero Fourth City and AI Hub.'
+              },
+              {
+                time: 'Corridor',
+                title: 'Sagar Highway Cross-Connectivity',
+                detail: 'Direct arterial linkage connecting Kadthal to Sagar Highway via Maheshwaram.'
+              },
+              {
+                time: 'Instant',
+                title: 'Spot Registration Ready',
+                detail: 'Clear title, demarcated boundary stones, and instant spot registrations with bank loans.'
+              }
+            ].map((loc, idx) => (
+              <div
+                key={idx}
+                className="p-5 rounded-2xl bg-slate-800/60 border border-slate-700/60 space-y-1.5"
+              >
+                <div className="text-xs font-extrabold uppercase tracking-wider text-brand-orange">
+                  {loc.time}
+                </div>
+                <h3 className="font-bold text-white text-sm sm:text-base">
+                  {loc.title}
+                </h3>
+                <p className="text-xs text-slate-300 leading-relaxed font-light">
+                  {loc.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Quick Action Navigation Strip */}
+          <div className="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
+            <div className="text-xs text-slate-400">
+              Explore 96 numbered villa plots on our interactive layout visualizer.
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href="/plots"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-brand-orange hover:bg-orange-600 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-lg transition-all"
+              >
+                <span>Interactive Master Plan (2D/3D)</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+              <Link
+                to="/gallery"
+                className="inline-flex items-center gap-2 border border-slate-700 hover:border-slate-500 text-slate-200 text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-lg transition-all"
+              >
+                <span>View Site Gallery</span>
+              </Link>
             </div>
           </div>
         </div>

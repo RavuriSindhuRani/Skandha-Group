@@ -19,6 +19,11 @@ export default function AboutLogoCrest({ className = '', isBanner = false, showB
       <img
         src="/assets/about_crest_bg.webp"
         alt="Skandha Group Luxury Heritage Background"
+        width="1920"
+        height="600"
+        loading={isBanner ? "eager" : "lazy"}
+        fetchpriority={isBanner ? "high" : "auto"}
+        decoding={isBanner ? "sync" : "async"}
         className="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-1000 ease-out pointer-events-none"
       />
 
@@ -52,6 +57,10 @@ export default function AboutLogoCrest({ className = '', isBanner = false, showB
         <img
           src="/assets/skandha_circle_orange_crest.png"
           alt="Skandha Group 3D Circular Emblem with Orange Background"
+          width="352"
+          height="352"
+          loading={isBanner ? "eager" : "lazy"}
+          decoding="async"
           className="w-56 h-56 sm:w-68 sm:h-68 md:w-80 md:h-80 lg:w-88 lg:h-88 object-contain rounded-full filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.95)] drop-shadow-[0_0_35px_rgba(241,90,36,0.35)] transform group-hover:scale-105 transition-transform duration-700 ease-out"
         />
       </div>

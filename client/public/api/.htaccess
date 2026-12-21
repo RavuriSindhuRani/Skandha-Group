@@ -15,7 +15,13 @@
   RewriteRule ^(.*)$ index.php [QSA,L]
 </IfModule>
 
-# Force zero caching on all API responses and JSON files
+# Force zero caching and enable universal CORS on all API responses and JSON files
+<IfModule mod_headers.c>
+  Header always set Access-Control-Allow-Origin "*"
+  Header always set Access-Control-Allow-Methods "GET, POST, PUT, PATCH, DELETE, OPTIONS"
+  Header always set Access-Control-Allow-Headers "Content-Type, Authorization, X-Requested-With, Cache-Control, Pragma"
+</IfModule>
+
 <FilesMatch "\.(json|php)$">
   Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
   Header set Pragma "no-cache"

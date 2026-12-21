@@ -1,8 +1,45 @@
-# Skandha Group Production Robots Configuration
-User-agent: *
+# ======================================================================
+# Skandha Group - Official Search Engine Robots Configuration
+# Website: https://skandhagroups.co.in/
+# ======================================================================
+
+# Specific crawler configuration for Google Image & Favicon Crawler
+User-agent: Googlebot-Image
 Allow: /
+Allow: /favicon*
+Allow: /assets/
+Allow: /*.png$
+Allow: /*.ico$
+Allow: /*.webp$
+
+User-agent: Google Favicon
+Allow: /
+Allow: /favicon*
+Allow: /favicon.ico
+Allow: /*.png$
+Allow: /*.ico$
+
+User-agent: *
+
+# Allow crawling of all public pages and static assets
+Allow: /
+Allow: /assets/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.webp$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.ico$
+Allow: /*.svg$
+Allow: /*.gif$
+Allow: /*.pdf$
+
+# Disallow private administrative portal and internal APIs
 Disallow: /admin
+Disallow: /admin/
+Disallow: /api
 Disallow: /api/
 
-# Official XML Sitemap for Google Search Console & Bing Webmaster Tools
+# XML Sitemap Index
 Sitemap: https://skandhagroups.co.in/sitemap.xml

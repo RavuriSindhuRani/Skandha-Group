@@ -40,21 +40,12 @@ import {
   getPlotSyncVersion,
   notifyPlotsChangedLocally
 } from '../../api/client';
-import { getEnrichedPlots, statusColors } from '../../visualizer/masterPlanData';
+import { masterPlotsData, getEnrichedPlots, statusColors } from '../../visualizer/masterPlanData';
 import LayoutMasterView from '../../visualizer/LayoutMasterView';
 
 // Local storage override helpers to guarantee plot and booking data persistence
-const CURRENT_APP_VERSION = 'v2.1_sqlite_permanent';
-
 const getLocalOverrides = () => {
   try {
-    // Automatic Cache Self-Healing: Purge stale legacy overrides on existing user devices
-    const storedVer = localStorage.getItem('skandha_app_version');
-    if (storedVer !== CURRENT_APP_VERSION) {
-      localStorage.removeItem('skandha_plots_overrides');
-      localStorage.setItem('skandha_app_version', CURRENT_APP_VERSION);
-      return {};
-    }
     const raw = localStorage.getItem('skandha_plots_overrides');
     return raw ? JSON.parse(raw) : {};
   } catch (e) {
@@ -65,12 +56,7 @@ const getLocalOverrides = () => {
 const saveLocalOverride = (plotNumber, data) => {
   try {
     const current = getLocalOverrides();
-    const st = (data.status || '').toLowerCase().trim();
-    if (st === 'available') {
-      delete current[plotNumber];
-    } else {
-      current[plotNumber] = { ...(current[plotNumber] || {}), ...data, updatedAt: Date.now() };
-    }
+    current[plotNumber] = { ...(current[plotNumber] || {}), ...data, updatedAt: Date.now() };
     localStorage.setItem('skandha_plots_overrides', JSON.stringify(current));
   } catch (e) {
     console.error('Failed to save plot override:', e);
@@ -215,11 +201,19 @@ export default function AdminPlots() {
       if (res && res.success && Array.isArray(res.plots) && res.plots.length > 0) {
         const localOverrides = getLocalOverrides();
         const merged = res.plots.map(p => {
-          const loc = localOverrides[p.plotNumber];
-          if (loc && loc.status && loc.status !== 'available' && p.status === 'available') {
-            return { ...p, ...loc };
-          }
-          return p;
+          const master = masterPlotsData.find(m => m.plotNumber === p.plotNumber) || {};
+          const loc = localOverrides[p.plotNumber] || {};
+          return {
+            ...master,
+            ...p,
+            ...loc,
+            areaSqYds: loc.areaSqYds !== undefined ? Number(loc.areaSqYds) : (p.areaSqYds !== undefined ? Number(p.areaSqYds) : master.areaSqYds),
+            dimensions: loc.dimensions || p.dimensions || master.dimensions,
+            facing: loc.facing || p.facing || master.facing,
+            roadWidth: loc.roadWidth || p.roadWidth || master.roadWidth || '33ft',
+            block: loc.block || p.block || master.block,
+            isCorner: loc.isCorner !== undefined ? loc.isCorner : (p.isCorner !== undefined ? p.isCorner : master.isCorner)
+          };
         });
         setPlots(merged);
         setTotal(res.total);
@@ -236,7 +230,23 @@ export default function AdminPlots() {
     try {
       const res = await adminGetPlots({ all: 'true' });
       if (res && res.success && Array.isArray(res.plots) && res.plots.length > 0) {
-        setAllPlots(getEnrichedPlots(res.plots));
+        const localOverrides = getLocalOverrides();
+        const merged = res.plots.map(p => {
+          const master = masterPlotsData.find(m => m.plotNumber === p.plotNumber) || {};
+          const loc = localOverrides[p.plotNumber] || {};
+          return {
+            ...master,
+            ...p,
+            ...loc,
+            areaSqYds: loc.areaSqYds !== undefined ? Number(loc.areaSqYds) : (p.areaSqYds !== undefined ? Number(p.areaSqYds) : master.areaSqYds),
+            dimensions: loc.dimensions || p.dimensions || master.dimensions,
+            facing: loc.facing || p.facing || master.facing,
+            roadWidth: loc.roadWidth || p.roadWidth || master.roadWidth || '33ft',
+            block: loc.block || p.block || master.block,
+            isCorner: loc.isCorner !== undefined ? loc.isCorner : (p.isCorner !== undefined ? p.isCorner : master.isCorner)
+          };
+        });
+        setAllPlots(getEnrichedPlots(merged));
         return;
       }
     } catch (err) {
@@ -495,16 +505,27 @@ export default function AdminPlots() {
     e.preventDefault();
     setFeedbackError('');
     const targetPlotNum = editPlot ? editPlot.plotNumber : Number(formData.plotNumber);
+    const areaNum = Number(formData.areaSqYds) || 183;
+    const basePriceNum = Number(formData.basePricePerSqYd) || 12500;
     const savePayload = {
       ...formData,
       plotNumber: targetPlotNum,
-      areaSqYds: Number(formData.areaSqYds)
+      areaSqYds: areaNum,
+      basePricePerSqYd: basePriceNum,
+      totalPrice: areaNum * basePriceNum
     };
     saveLocalOverride(targetPlotNum, savePayload);
 
+    // Immediately update local states so table, visualizer, and drawers reflect new specifications with 0ms latency
+    setPlots(prev => prev.map(p => p.plotNumber === targetPlotNum ? { ...p, ...savePayload } : p));
+    setAllPlots(prev => prev.map(p => p.plotNumber === targetPlotNum ? { ...p, ...savePayload } : p));
+    if (selectedPlot && selectedPlot.plotNumber === targetPlotNum) {
+      setSelectedPlot(prev => ({ ...prev, ...savePayload }));
+    }
+
     try {
       if (editPlot) {
-        await adminUpdatePlot(editPlot.plotNumber, formData);
+        await adminUpdatePlot(editPlot.plotNumber, savePayload);
       } else {
         await adminCreatePlot(savePayload);
       }
@@ -514,7 +535,7 @@ export default function AdminPlots() {
       console.warn('Backend save plot failed, saved locally:', err);
     }
 
-    setFeedbackMsg(`Plot ${targetPlotNum} saved successfully.`);
+    setFeedbackMsg(`Plot ${targetPlotNum} specifications saved successfully.`);
     if (editPlot) setEditPlot(null);
     else setIsAddOpen(false);
     loadPlots();

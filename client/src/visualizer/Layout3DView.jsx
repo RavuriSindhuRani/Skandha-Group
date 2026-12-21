@@ -62,23 +62,11 @@ export const WALK_ROADS = [
     lookAhead: 16
   },
   {
-    id: 'ROAD-60-TOP',
-    name: "60' Arterial Road",
-    shortName: "60' Arterial",
-    startX: -86,
-    endX: 70,
-    z: -47,
-    axis: 'x',
-    cameraHeight: 2.3,
-    forwardYaw: Math.PI / 2, // Facing +X (East)
-    lookAhead: 18
-  },
-  {
     id: 'ROAD-33-EAST',
     name: "33' East Road",
     shortName: "33' East Road",
     x: 73.5,
-    startZ: -50,
+    startZ: -40,
     endZ: 60,
     axis: 'z',
     cameraHeight: 2.1,
@@ -94,7 +82,7 @@ export const WALK_ROADS = [
     endZ: -40,
     axis: 'z',
     cameraHeight: 2.1,
-    forwardYaw: 0, // Facing -Z (North toward 60ft road)
+    forwardYaw: 0, // Facing -Z (North)
     lookAhead: 16
   }
 ];
@@ -1013,8 +1001,6 @@ export function Vehicle3D({ color }) {
 export function MovingVehicles3D({ animate = true }) {
   const hwySouthRef = useRef();
   const hwyNorthRef = useRef();
-  const road60EastRef = useRef();
-  const road60WestRef = useRef();
   const roadMidEastRef = useRef();
   const roadMidWestRef = useRef();
   const roadV2Ref = useRef();
@@ -1031,27 +1017,17 @@ export function MovingVehicles3D({ animate = true }) {
       hwyNorthRef.current.position.z -= delta * 15;
       if (hwyNorthRef.current.position.z < -56) hwyNorthRef.current.position.z = 66;
     }
-    // 3. 60ft Road Eastbound (Silver Sedan)
-    if (road60EastRef.current) {
-      road60EastRef.current.position.x += delta * 13;
-      if (road60EastRef.current.position.x > 74) road60EastRef.current.position.x = -88;
-    }
-    // 4. 60ft Road Westbound (Royal Blue Sedan)
-    if (road60WestRef.current) {
-      road60WestRef.current.position.x -= delta * 12;
-      if (road60WestRef.current.position.x < -88) road60WestRef.current.position.x = 74;
-    }
-    // 5. 33ft Central Boulevard Eastbound (Ruby Red Sedan matching Plots99 photo!)
+    // 3. 33ft Central Boulevard Eastbound (Ruby Red Sedan matching Plots99 photo!)
     if (roadMidEastRef.current) {
       roadMidEastRef.current.position.x += delta * 9.5;
       if (roadMidEastRef.current.position.x > 62) roadMidEastRef.current.position.x = -72;
     }
-    // 6. 33ft Central Boulevard Westbound (Warm Amber Compact)
+    // 4. 33ft Central Boulevard Westbound (Warm Amber Compact)
     if (roadMidWestRef.current) {
       roadMidWestRef.current.position.x -= delta * 8.5;
       if (roadMidWestRef.current.position.x < -72) roadMidWestRef.current.position.x = 62;
     }
-    // 7. Internal Cross Street Road V2 Southbound (Violet Crossover)
+    // 5. Internal Cross Street Road V2 Southbound (Violet Crossover)
     if (roadV2Ref.current) {
       roadV2Ref.current.position.z += delta * 8;
       if (roadV2Ref.current.position.z > 58) roadV2Ref.current.position.z = -38;
@@ -1068,23 +1044,15 @@ export function MovingVehicles3D({ animate = true }) {
       <group ref={hwyNorthRef} position={[74.5, 0.05, 35]} rotation={[0, Math.PI, 0]}>
         <Vehicle3D color="#059669" />
       </group>
-      {/* 3. 60ft Arterial Road: Silver Sedan (Eastbound towards Highway) */}
-      <group ref={road60EastRef} position={[-40, 0.05, -44.5]} rotation={[0, Math.PI / 2, 0]}>
-        <Vehicle3D color="#E2E8F0" />
-      </group>
-      {/* 4. 60ft Arterial Road: Royal Blue Sedan (Westbound) */}
-      <group ref={road60WestRef} position={[30, 0.05, -49.5]} rotation={[0, -Math.PI / 2, 0]}>
-        <Vehicle3D color="#2563EB" />
-      </group>
-      {/* 5. 33ft Central Boulevard: Ruby Red Sedan (Eastbound, matching Plots99 photo!) */}
+      {/* 3. 33ft Central Boulevard: Ruby Red Sedan (Eastbound, matching Plots99 photo!) */}
       <group ref={roadMidEastRef} position={[-20, 0.05, 1.8]} rotation={[0, Math.PI / 2, 0]}>
         <Vehicle3D color="#DC2626" />
       </group>
-      {/* 6. 33ft Central Boulevard: Warm Amber Compact (Westbound) */}
+      {/* 4. 33ft Central Boulevard: Warm Amber Compact (Westbound) */}
       <group ref={roadMidWestRef} position={[40, 0.05, -1.0]} rotation={[0, -Math.PI / 2, 0]}>
         <Vehicle3D color="#D97706" />
       </group>
-      {/* 7. Internal Cross Street Road V2: Violet Crossover (Southbound) */}
+      {/* 5. Internal Cross Street Road V2: Violet Crossover (Southbound) */}
       <group ref={roadV2Ref} position={[-3.5, 0.05, 15]}>
         <Vehicle3D color="#7C3AED" />
       </group>
@@ -1450,7 +1418,7 @@ export function ConnectedRoadNetwork({ onRoadClick }) {
               </group>
             )}
 
-            {/* Arterial 60ft Road: White Dashed Centerline */}
+            {/* Road Dashed Centerline */}
             {isArterial && (
               <mesh position={[0, 0.008, 0]} rotation={[-Math.PI / 2, 0, 0]}>
                 <planeGeometry args={[w, 0.28]} />
@@ -1799,20 +1767,6 @@ function paintRegionalKadthalMap(ctx, width, height) {
   ctx.strokeStyle = '#FCD34D';
   ctx.lineWidth = 2.5;
   ctx.stroke();
-
-  // 60' Arterial Road (East-West through Site)
-  ctx.strokeStyle = '#334155';
-  ctx.lineWidth = 12;
-  ctx.beginPath();
-  ctx.moveTo(850, 840);
-  ctx.lineTo(1600, 840);
-  ctx.stroke();
-
-  ctx.strokeStyle = '#FFFFFF';
-  ctx.lineWidth = 2;
-  ctx.setLineDash([8, 8]);
-  ctx.stroke();
-  ctx.setLineDash([]);
 
   // 6. Srisailam Highway (NH-765 - Major 4-Lane National Highway Corridor)
   ctx.strokeStyle = '#1E293B';

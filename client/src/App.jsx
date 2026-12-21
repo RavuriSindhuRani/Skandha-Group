@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { fetchPublicSettings, trackActivityEvent } from './api/client';
 import { AuthProvider, useAuth } from './context/AuthContext';
@@ -15,14 +15,17 @@ import ProjectPage from './pages/ProjectPage';
 import GalleryPage from './pages/GalleryPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
+import BlogsPage from './pages/BlogsPage';
+import BlogDetailPage from './pages/BlogDetailPage';
+import CorridorPage from './pages/CorridorPage';
 
-// Standalone Master Plan Plot Viewer (Completely Separate App Experience)
-import PlotViewerStandalone from './pages/PlotViewerStandalone';
+// Standalone Master Plan Plot Viewer (Lazy-loaded so vendor-three never loads on marketing pages)
+const PlotViewerStandalone = lazy(() => import('./pages/PlotViewerStandalone'));
 
 // Admin Pages
 import AdminLogin from './pages/admin/AdminLogin';
 import AdminLayout from './pages/admin/AdminLayout';
-import AdminPlots from './pages/admin/AdminPlots';
+const AdminPlots = lazy(() => import('./pages/admin/AdminPlots'));
 import AdminBookings from './pages/admin/AdminBookings';
 
 // Protected Admin Route Guard
@@ -69,6 +72,26 @@ function PublicLayout({ settings }) {
           <Route path="/projects" element={<ProjectPage />} />
           <Route path="/brundavanam" element={<ProjectPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/blogs" element={<BlogsPage settings={settings} />} />
+          <Route path="/blogs/sagar-highway-open-plots-growth" element={<Navigate to="/blogs/srisailam-highway-real-estate-investment" replace />} />
+          <Route path="/blogs/dtcp-approved-plots-telangana-guide" element={<Navigate to="/blogs/kadthal-residential-open-plots-guide" replace />} />
+          <Route path="/blogs/skandha-group-brundavanam-real-estate-vision" element={<Navigate to="/blogs/kadthal-residential-open-plots-guide" replace />} />
+          <Route path="/blogs/:slug" element={<BlogDetailPage settings={settings} />} />
+          <Route path="/blog" element={<Navigate to="/blogs" replace />} />
+
+          {/* Location Corridor Landing Pages (Kadthal, Srisailam Highway, Sagar Highway) */}
+          <Route path="/kadthal-plots" element={<CorridorPage slug="kadthal-plots" settings={settings} />} />
+          <Route path="/kadthal-open-plots" element={<Navigate to="/kadthal-plots" replace />} />
+          <Route path="/srisailam-highway-plots" element={<CorridorPage slug="srisailam-highway-plots" settings={settings} />} />
+          <Route path="/srisailam-highway-ventures" element={<Navigate to="/srisailam-highway-plots" replace />} />
+          <Route path="/sagar-highway-plots" element={<CorridorPage slug="sagar-highway-plots" settings={settings} />} />
+          <Route path="/sagar-highway-projects" element={<Navigate to="/sagar-highway-plots" replace />} />
+          {/* Dedicated SEO Landing Pages */}
+          <Route path="/open-plots-in-kadthal" element={<CorridorPage slug="open-plots-in-kadthal" settings={settings} />} />
+          <Route path="/open-plots-near-future-city" element={<CorridorPage slug="open-plots-near-future-city" settings={settings} />} />
+          <Route path="/plots-on-srisailam-highway" element={<CorridorPage slug="plots-on-srisailam-highway" settings={settings} />} />
+          <Route path="/dtcp-approved-plots-hyderabad" element={<CorridorPage slug="dtcp-approved-plots-hyderabad" settings={settings} />} />
+          <Route path="/brundavanam-kadthal" element={<ProjectPage />} />
           <Route path="/about" element={<AboutPage settings={settings} />} />
           <Route path="/contact" element={<ContactPage settings={settings} />} />
           <Route path="*" element={<Navigate to="/" replace />} />
@@ -90,7 +113,7 @@ const DEFAULT_APP_SETTINGS = {
   dtcpNumber: 'TLP NO. 87/2024/H',
   reraNumber: 'P02400009081',
   heroVideoUrl: '/assets/skanda-group.mp4',
-  heroPosterUrl: '/assets/hero_cover.webp',
+  heroPosterUrl: '',
   brochurePdfUrl: '/assets/skandha_brochure.pdf',
   flyerPdfUrl: '/assets/skandha_flyer.pdf',
   socialLinks: {
@@ -106,17 +129,6 @@ export default function App() {
   const [settings, setSettings] = useState(DEFAULT_APP_SETTINGS);
 
   useEffect(() => {
-    // Automatic Cache Self-Healing: Purge stale legacy overrides on existing user devices
-    try {
-      const CURRENT_APP_VERSION = 'v2.1_sqlite_permanent';
-      const storedVer = localStorage.getItem('skandha_app_version');
-      if (storedVer !== CURRENT_APP_VERSION) {
-        localStorage.removeItem('skandha_plots_overrides');
-        localStorage.setItem('skandha_app_version', CURRENT_APP_VERSION);
-        console.log('[Cache Migration] Upgraded client device storage to v2.1 persistent engine.');
-      }
-    } catch (e) {}
-
     fetchPublicSettings()
       .then(res => res.success && setSettings(res.settings))
       .catch(console.error);
@@ -130,7 +142,8 @@ export default function App() {
 
   return (
     <AuthProvider>
-      <Routes>
+      <Suspense fallback={<div className="min-h-screen flex items-center justify-center bg-slate-50"><div className="w-8 h-8 border-4 border-brand-orange border-t-transparent rounded-full animate-spin" /></div>}>
+        <Routes>
         {/* Admin Login */}
         <Route path="/admin/login" element={<AdminLogin />} />
 
@@ -159,7 +172,8 @@ export default function App() {
 
         {/* Public Marketing Website */}
         <Route path="/*" element={<PublicLayout settings={settings} />} />
-      </Routes>
+        </Routes>
+      </Suspense>
     </AuthProvider>
   );
 }

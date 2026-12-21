@@ -7,9 +7,17 @@ import {
   CheckCircle2,
   AlertCircle,
   ExternalLink,
-  MessageCircle
+  MessageCircle,
+  Phone,
+  MapPin
 } from 'lucide-react';
 import { submitLead, trackActivityEvent } from '../api/client';
+import SEOHead from '../components/SEOHead';
+import {
+  PAGE_SEO,
+  getContactPageSchema,
+  getBreadcrumbSchema
+} from '../utils/seoData';
 
 export default function ContactPage({ settings }) {
   const [formData, setFormData] = useState({
@@ -103,6 +111,20 @@ export default function ContactPage({ settings }) {
 
   return (
     <div className="bg-white">
+      {/* Page-Specific Technical SEO & Schema Injection */}
+      <SEOHead
+        title={PAGE_SEO.contact.title}
+        description={PAGE_SEO.contact.description}
+        canonical={PAGE_SEO.contact.canonical}
+        ogImage={PAGE_SEO.contact.ogImage}
+        ogType="website"
+        robots="index, follow"
+        schema={[
+          getContactPageSchema(),
+          getBreadcrumbSchema(PAGE_SEO.contact.breadcrumbs)
+        ]}
+      />
+
       {/* ========================================================== */}
       {/* 1. TOP HERO HEADER (MATCHING skanda-groups.vercel.app)     */}
       {/* ========================================================== */}
@@ -113,12 +135,12 @@ export default function ContactPage({ settings }) {
             <span>Direct Client Services &amp; Corporate Desk</span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-extrabold text-[#202124] tracking-tight leading-tight font-serif">
-            Connect with Skandha Groups
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#202124] tracking-tight leading-tight font-serif">
+            Contact Skandha Group for Residential Plot Enquiries
           </h1>
 
-          <p className="text-base sm:text-lg text-[#6B7280] mt-4 leading-relaxed font-light">
-            Have questions regarding our developments, statutory standards, or corporate consultations? Our advisory team is ready to assist you.
+          <p className="text-base sm:text-lg text-[#6B7280] mt-4 leading-relaxed font-light max-w-3xl mx-auto">
+            Connect directly with Skandha Group for plot availability, pricing, site visits, and DTCP sanction details for Brundavanam in Kadthal along Sri Sailam Highway. Visit our corporate office in Hastinapuram, Hyderabad or schedule a complimentary guided site tour with cab pickup 7 days a week.
           </p>
         </div>
       </section>
@@ -162,7 +184,30 @@ export default function ContactPage({ settings }) {
                 </div>
               </div>
 
-              {/* Card 2: Email Inquiries */}
+              {/* Card 2: Phone Inquiries */}
+              <div className="p-6 rounded-2xl bg-white border border-[#E5E7EB] shadow-xs hover:border-[#F58220] transition-colors">
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl bg-[#FFF5EC] text-[#F58220] flex items-center justify-center shrink-0">
+                    <Phone className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h3 className="text-sm font-bold uppercase text-[#202124] tracking-wider">
+                      Plot Enquiry Line
+                    </h3>
+                    <p className="text-xs text-[#6B7280] mt-1">
+                      Direct telephone assistance for pricing, layout plans, and site visits:
+                    </p>
+                    <a
+                      href="tel:+919100031199"
+                      className="inline-block mt-2 text-base font-bold text-[#F58220] hover:underline"
+                    >
+                      +91 91000 31199
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              {/* Card 3: Email Inquiries */}
               <div className="p-6 rounded-2xl bg-white border border-[#E5E7EB] shadow-xs hover:border-[#F58220] transition-colors">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-xl bg-[#FFF5EC] text-[#F58220] flex items-center justify-center shrink-0">
@@ -185,18 +230,19 @@ export default function ContactPage({ settings }) {
                 </div>
               </div>
 
-              {/* Card 3: Corporate Office Hours */}
-              <div className="p-6 rounded-2xl bg-[#F7F7F7] border border-[#E5E7EB]">
+              {/* Card 4: Corporate Office Hours & Site Visits */}
+              <div className="p-6 rounded-2xl bg-[#FFF5EC] border border-orange-200">
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-gray-200 text-[#202124] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#F58220] text-white flex items-center justify-center shrink-0">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
                     <h3 className="text-xs font-bold uppercase text-[#202124] tracking-wider">
-                      Corporate Office Hours
+                      Office Hours &amp; Site Visits
                     </h3>
                     <p className="text-xs text-[#6B7280] mt-1 leading-relaxed">
-                      Monday &ndash; Sunday: 9:30 AM to 6:30 PM (Site Visits 7 Days a Week)
+                      Monday &ndash; Sunday: 9:30 AM to 6:30 PM.<br />
+                      Complimentary escorted site tours available 7 days a week with cab pickup from Hyderabad.
                     </p>
                   </div>
                 </div>

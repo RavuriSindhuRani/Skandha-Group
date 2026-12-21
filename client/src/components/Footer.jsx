@@ -48,15 +48,19 @@ export default function Footer({ settings }) {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Column 1: Brand, Tagline, Email & Social Circles (5 cols) */}
           <div className="lg:col-span-5 space-y-4">
-            <Link to="/" className="inline-block">
+            <Link to="/" className="inline-block" title="Skandha Groups (skandhagroups.co.in)">
               <img
                 src="/assets/skandha_logo_official.png"
-                alt="Skandha Group Logo"
+                alt="Skandha Groups (skandhagroups) Official Logo"
+                width="220"
+                height="80"
+                loading="lazy"
+                decoding="async"
                 className="h-16 sm:h-20 w-auto object-contain"
               />
             </Link>
             <p className="text-sm text-slate-300 leading-relaxed max-w-sm">
-              Discover DTCP approved premium open plots in Kadthal along Sri Sailam Highway &amp; Sagar Highway by Skandha Group, near Telangana Future City.
+              Discover DTCP approved premium open plots in Kadthal along Sri Sailam Highway &amp; Sagar Highway by Skandha Groups (skandhagroups), near Telangana Future City.
             </p>
 
             <div className="flex items-center gap-2.5 text-sm text-slate-200 pt-1">
@@ -159,6 +163,30 @@ export default function Footer({ settings }) {
                 </Link>
               </li>
               <li>
+                <Link to="/blogs" className="hover:text-brand-orange transition-colors flex items-center gap-1.5">
+                  <span className="text-brand-orange text-xs">▶</span>
+                  <span>Real Estate Blogs</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/kadthal-plots" className="hover:text-brand-orange transition-colors flex items-center gap-1.5">
+                  <span className="text-brand-orange text-xs">▶</span>
+                  <span>Plots in Kadthal</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/srisailam-highway-plots" className="hover:text-brand-orange transition-colors flex items-center gap-1.5">
+                  <span className="text-brand-orange text-xs">▶</span>
+                  <span>Srisailam Highway Plots</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/sagar-highway-plots" className="hover:text-brand-orange transition-colors flex items-center gap-1.5">
+                  <span className="text-brand-orange text-xs">▶</span>
+                  <span>Sagar Highway Plots</span>
+                </Link>
+              </li>
+              <li>
                 <Link to="/contact" className="hover:text-brand-orange transition-colors flex items-center gap-1.5">
                   <span className="text-brand-orange text-xs">▶</span>
                   <span>Contact &amp; Map</span>
@@ -183,7 +211,12 @@ export default function Footer({ settings }) {
       {/* SEO Corridor Keywords Strip */}
       <div className="relative z-10 border-t border-white/5 py-3.5 px-4 sm:px-6 lg:px-8 text-center bg-black/40">
         <p className="max-w-7xl mx-auto text-[11px] sm:text-xs text-slate-300 leading-relaxed">
-          <span className="font-bold text-slate-200">Skandha Group</span> &bull; DTCP Approved Open Plots in Kadthal &bull; Sri Sailam Highway (NH-765) &bull; Sagar Highway Corridor &bull; Near Telangana Future City &bull; TS RERA Registered Villa Plots
+          <span className="font-bold text-slate-200">Skandha Groups (skandhagroups)</span> &bull;{' '}
+          <Link to="/open-plots-in-kadthal" className="hover:text-brand-orange transition-colors">Open Plots in Kadthal</Link> &bull;{' '}
+          <Link to="/plots-on-srisailam-highway" className="hover:text-brand-orange transition-colors">Srisailam Highway (NH-765)</Link> &bull;{' '}
+          <Link to="/open-plots-near-future-city" className="hover:text-brand-orange transition-colors">Open Plots Near Future City</Link> &bull;{' '}
+          <Link to="/dtcp-approved-plots-hyderabad" className="hover:text-brand-orange transition-colors">DTCP Approved Plots Hyderabad</Link> &bull;{' '}
+          <Link to="/brundavanam-kadthal" className="hover:text-brand-orange transition-colors">Brundavanam Kadthal</Link>
         </p>
       </div>
 
@@ -191,7 +224,7 @@ export default function Footer({ settings }) {
       <div className="relative z-10 bg-[#00050d] border-t border-white/10 py-4 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-300">
           <div>
-            Copyright &copy; {new Date().getFullYear()} Skandha Group. All Rights Reserved.
+            Copyright &copy; {new Date().getFullYear()} Skandha Groups (skandhagroups.co.in). All Rights Reserved.
           </div>
           <div className="flex items-center gap-1.5 text-xs text-slate-400">
             <span>Designed &amp; Developed by</span>

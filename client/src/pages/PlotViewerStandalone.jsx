@@ -55,6 +55,8 @@ import { fetchPlots, fetchPlotStats, trackActivityEvent, submitLead, getPlotSync
 import { getEnrichedPlots, LAYOUT_BOUNDS, statusColors } from '../visualizer/masterPlanData';
 import LayoutMasterView, { WALK_ROADS } from '../visualizer/LayoutMasterView';
 import EnquiryModal from '../components/EnquiryModal';
+import SEOHead from '../components/SEOHead';
+import { PAGE_SEO, getBreadcrumbSchema } from '../utils/seoData';
 
 // Official Location Highlights matching Flyer Page 2 verbatim
 const locationHighlights = [
@@ -90,7 +92,7 @@ const projectHighlights = [
 // 15 Master Layout Amenities matching Plots99
 const layoutAmenities = [
   { title: 'DTCP & RERA Approved', desc: 'TLP No. 87/2024/H & PO2400009081 sanctioned layout', icon: ShieldCheck },
-  { title: '60ft & 33ft BT Roads', desc: 'Heavy-duty blacktop boulevards with kerb stones', icon: Navigation },
+  { title: '40ft & 33ft BT Roads', desc: 'Heavy-duty blacktop boulevards with kerb stones', icon: Navigation },
   { title: '24/7 Gated Security', desc: 'Round-the-clock security cabin & boom barrier', icon: ShieldCheck },
   { title: 'Grand Entrance Arch', desc: 'Imposing architectural arch welcoming residents', icon: Building },
   { title: 'Overhead Water Tank', desc: 'High-capacity storage tank with pipeline to every plot', icon: Droplets },
@@ -681,6 +683,19 @@ export default function PlotViewerStandalone({ settings }) {
 
   return (
     <div ref={containerRef} className="flex flex-col min-h-screen justify-between bg-slate-100 font-sans text-slate-800">
+      {/* Page-Specific Technical SEO & Schema Injection */}
+      <SEOHead
+        title={PAGE_SEO.plots.title}
+        description={PAGE_SEO.plots.description}
+        canonical={PAGE_SEO.plots.canonical}
+        ogImage={PAGE_SEO.plots.ogImage}
+        ogType="website"
+        robots="index, follow"
+        schema={[
+          getBreadcrumbSchema(PAGE_SEO.plots.breadcrumbs)
+        ]}
+      />
+
       <div id="main" className="grow">
         {/* ========================================================== */}
         {/* 1. TOP INTERACTIVE MASTER PLAN MAP (FIXED 75VH)            */}
@@ -982,7 +997,7 @@ export default function PlotViewerStandalone({ settings }) {
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-slate-500 font-medium">Area</span>
-                <strong className="text-slate-900 font-bold">{selectedPlot.areaSqYds}.00 yd²</strong>
+                <strong className="text-slate-900 font-bold">{selectedPlot.areaSqYds} yd²</strong>
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-slate-500 font-medium">Dimensions</span>
@@ -1980,6 +1995,8 @@ export default function PlotViewerStandalone({ settings }) {
                             className="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-transparent outline-none transition-all"
                           >
                             <option value="Any Facing">Any Facing</option>
+                            <option value="East">East Facing</option>
+                            <option value="West">West Facing</option>
                             <option value="North-East">North-East Facing</option>
                             <option value="North-West">North-West Facing</option>
                             <option value="South-East">South-East Facing</option>
@@ -2076,7 +2093,7 @@ export default function PlotViewerStandalone({ settings }) {
                 </li>
                 <li className="flex items-center gap-1.5 hover:text-white transition-colors cursor-pointer" onClick={() => scrollToSection('sec-overview')}>
                   <ChevronRight className="w-3 h-3 text-emerald-500" />
-                  <span>60' Wide Arterial Highway Approach</span>
+                  <span>40' & 33' Blacktop Road Network</span>
                 </li>
                 <li className="flex items-center gap-1.5 hover:text-white transition-colors cursor-pointer" onClick={() => scrollToSection('sec-overview')}>
                   <ChevronRight className="w-3 h-3 text-emerald-500" />
