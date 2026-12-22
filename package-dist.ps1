@@ -41,14 +41,5 @@ function Build-DistZip($sourceDir, $zipName, $excludeMp4) {
     Write-Host "Created $zipName successfully from $(Split-Path $sourceDir -Leaf). Size: $mb MB"
 }
 
-# 1. Package client/dist (for direct client dist upload to Hostinger public_html)
-Build-DistZip $clientDistDir "client-dist.zip" $false
-Build-DistZip $clientDistDir "client-dist-lightweight.zip" $true
-
-# Also copy into client\ directory so it is available both in root and client\
-Copy-Item (Join-Path $rootPath "client-dist.zip") (Join-Path $rootPath "client\client-dist.zip") -Force
-Copy-Item (Join-Path $rootPath "client-dist-lightweight.zip") (Join-Path $rootPath "client\client-dist-lightweight.zip") -Force
-
-# 2. Package root dist
-Build-DistZip $rootDistDir "dist.zip" $false
-Build-DistZip $rootDistDir "dist-lightweight.zip" $true
+# Package clean client/dist into a single deployment zip (dist-lightweight.zip)
+Build-DistZip $clientDistDir "dist-lightweight.zip" $true

@@ -66,8 +66,37 @@ export default function CorridorPage({ slug, settings }) {
     }
   };
 
-  // Structured Data Schemas
+  // Structured Data Schemas (RealEstateListing + LocalBusiness + Place + BreadcrumbList + FAQPage)
   const schemas = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'RealEstateListing',
+      '@id': `https://skandhagroups.co.in/${data.slug}/#listing`,
+      name: `${data.heroTitle} — Brundavanam by Skandha Groups`,
+      description: data.metaDescription,
+      url: `https://skandhagroups.co.in/${data.slug}/`,
+      datePosted: '2026-11-01',
+      image: `https://skandhagroups.co.in${data.heroImage}`,
+      offeredBy: {
+        '@type': 'LocalBusiness',
+        name: 'Skandha Groups',
+        telephone: '+919100031199',
+        email: 'contact@skandhagroup.com',
+        url: 'https://skandhagroups.co.in/',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: '# 8-7-91/17/1, 4th Floor Bata Building, Beside Naveena Hospital, Main Road, Hastinapuram',
+          addressLocality: 'Hyderabad',
+          addressRegion: 'Telangana',
+          postalCode: '500079',
+          addressCountry: 'IN'
+        }
+      },
+      additionalProperty: [
+        { '@type': 'PropertyValue', name: 'DTCP Sanction Order', value: 'TLP NO. 87/2024/H' },
+        { '@type': 'PropertyValue', name: 'TS RERA Registration', value: 'PO2400009081' }
+      ]
+    },
     {
       '@context': 'https://schema.org',
       '@type': 'Place',

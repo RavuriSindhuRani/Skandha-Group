@@ -14,8 +14,8 @@ export const BLOGS_DATA = [
     categorySlug: 'telangana-future-city',
     author: 'Skandha Research Desk',
     authorRole: 'Economic & Plotted Corridor Analyst',
-    publishedDate: 'December 12, 2026',
-    dateIso: '2026-12-12',
+    publishedDate: 'December 21, 2026',
+    dateIso: '2026-12-21',
     readTime: '8 min read',
     coverImage: '/assets/bharat_future_city_summit_venue.jpg',
     ogImage: 'https://skandhagroups.co.in/assets/bharat_future_city_summit_venue.jpg',
@@ -130,311 +130,6 @@ As the ₹9.70 lakh crore pipeline moves from MoUs into ground-level execution, 
     `
   },
   {
-    id: 'invest-telangana-global-summit-2026-day-1-bharat-future-city',
-    slug: 'invest-telangana-global-summit-2026-day-1-bharat-future-city',
-    title: 'Invest Telangana Global Summit 2026 Day 1 at Bharat Future City: "Pledge and Plot" Opens with 13 New Policies, 4,000+ Delegates & $3 Trillion 2047 Roadmap',
-    subtitle: 'CM A. Revanth Reddy, Defence Minister Rajnath Singh & Global Industry Leaders Launch Landmark Conclave at Bharat Future City — Accelerating South Hyderabad & Kadthal Open Plots Demand',
-    category: 'Telangana Future City & Global Summit',
-    categorySlug: 'telangana-future-city',
-    author: 'Skandha Research Desk',
-    authorRole: 'Economic & Plotted Corridor Analyst',
-    publishedDate: 'December 7, 2026',
-    dateIso: '2026-12-07',
-    readTime: '8 min read',
-    coverImage: '/assets/telangana_future_city_master_plan.jpg',
-    ogImage: 'https://skandhagroups.co.in/assets/telangana_future_city_master_plan.jpg',
-    tags: [
-      'Bharat Future City',
-      'Invest Telangana Global Summit 2026',
-      'Pledge and Plot',
-      'Future City Hyderabad',
-      'Telangana 2047',
-      'Srisailam Highway',
-      'Kadthal Open Plots',
-      'DTCP Approved',
-      'Skandha Groups',
-      'Brundavanam'
-    ],
-    keywords: 'skandhagroups, skandhagroups.co.in, Bharat Future City, Invest Telangana Global Summit 2026, Pledge and Plot, From Pledge to Product, Future City Hyderabad open plots, Telangana 2047 3 trillion economy, 13 new state policies telangana, kadthal open plots, srisailam highway open plots, dtcp approved plots kadthal, brundavanam kadthal, skandha groups',
-    featured: true,
-    excerpt: 'Day 1 (December 7, 2026) of the Invest Telangana Global Summit 2026 kicked off at Bharat Future City under the theme "Pledge and Plot". With 13 new state policies, 4,000+ delegates, The Deal Floor, and dedicated Bharat Future City urban planning sessions, explore what this means for Kadthal open plots.',
-    metaDescription: 'Day 1 of Invest Telangana Global Summit 2026 at Bharat Future City: "Pledge and Plot" theme, 13 new policies, 4,000 delegates, and impact on DTCP open plots in Kadthal on Srisailam Highway.',
-    highlights: [
-      'Day 1 Theme "Pledge and Plot" (Dec 7, 2026): Inaugural Plenary "From Pledge to Product" opened by CM A. Revanth Reddy, Union Defence Minister Rajnath Singh, Union Minister G. Kishan Reddy, Jharkhand CM Hemant Soren, and Deputy CM Mallu Bhatti Vikramarka.',
-      '13 New State Policies & Major Launches: Unveiling of 13 ease-of-doing-business policies, Telangana Thalli statue, Experience Telangana pavilion, Raksha Expo, and Gandhi Sarovar groundbreaking.',
-      'Direct Deal-Making Infrastructure: Features The Deal Floor (CEO-to-Minister tables), on-site G2B Clearance Desk, and B2B MoU Arenas across 6 halls (80,000+ sq meters) with 4,000 delegates and 1,000+ exhibitors.',
-      'Telangana 2047 Economic Roadmap: 52 sector sessions and 25 executive councils charting the path to a $1 Trillion economy by 2034 and $3 Trillion by 2047.',
-      'Bharat Future City & Kadthal Real Estate Boost: Dedicated urban planning, housing, AI, and semiconductor sessions reinforce Srisailam Highway (NH-765) and DTCP plots in Kadthal.'
-    ],
-    faqs: [
-      {
-        question: 'What is the theme of Day 1 at the Invest Telangana Global Summit 2026?',
-        answer: 'Day 1 (Monday, December 7, 2026) carries the theme "Pledge and Plot", anchored by the Inaugural Plenary titled "From Pledge to Product" (10:30 AM – 1:00 PM) at Bharat Future City, Hyderabad.'
-      },
-      {
-        question: 'Which dignitaries and leaders attended the Day 1 inaugural ceremony?',
-        answer: 'Chief Minister A. Revanth Reddy officially opened the summit alongside Union Defence Minister Rajnath Singh, Union Minister G. Kishan Reddy, Jharkhand Chief Minister Hemant Soren, and Telangana Deputy CM Mallu Bhatti Vikramarka.'
-      },
-      {
-        question: 'How is the summit structured for real-time investor deal-making?',
-        answer: 'Rather than focusing only on speeches, the summit operates with The Deal Floor for direct CEO-to-Minister meetings, an on-site G2B (Government-to-Business) Desk for instant clearances with department heads, and dedicated B2B Meetings & MoU Arenas.'
-      },
-      {
-        question: 'What is the Telangana 2047 vision unveiled at Bharat Future City?',
-        answer: 'Under the "Ideas for Telangana 2047: Inclusive Growth" track, the state outlined its long-term roadmap to reach a $1 trillion economy by 2034 and a $3 trillion economy by 2047, powered by AI, semiconductors, data centres, solar energy, and Bharat Future City development.'
-      },
-      {
-        question: 'How does Bharat Future City Day 1 momentum benefit Kadthal plot buyers?',
-        answer: 'With dedicated sessions on Bharat Future City Development and Housing & Urban Planning, commercial and residential infrastructure along Srisailam Highway (NH-765) is entering rapid execution. DTCP and TS RERA approved plots in Kadthal—such as Brundavanam by Skandha Groups—offer freehold ownership just 15–20 minutes from the Future City hub.'
-      }
-    ],
-    content: `
-## Day 1 at Bharat Future City: "Pledge and Plot" Sets Telangana's Growth Engine in Motion
-
-Today—**Monday, December 7, 2026**—marks the historic opening day of the **Invest Telangana Global Summit 2026** at **Bharat Future City, Hyderabad**. Carrying the apt Day 1 theme **"Pledge and Plot"**, the three-day conclave immediately shifted gears from policy announcements to actionable industrial execution and plotted urban development.
-
-Running across **six massive exhibition halls spanning over 80,000 square meters**, the summit brings together approximately **4,000 registered delegates**—including global industrialists, institutional financial experts, and technology leaders—alongside **1,000+ exhibiting organizations**.
-
----
-
-## 1. Inaugural Plenary ("From Pledge to Product") & Landmark Launches
-
-The summit opened with the flagship **Inaugural Plenary: "From Pledge to Product" (10:30 AM – 1:00 PM)**, featuring top national and state leadership sharing a unified vision for industrial expansion:
-
-- **Key Dignitaries:** Chief Minister **A. Revanth Reddy** formally inaugurated the summit alongside Union Defence Minister **Rajnath Singh**, Union Minister **G. Kishan Reddy**, Jharkhand Chief Minister **Hemant Soren**, and Telangana Deputy Chief Minister **Mallu Bhatti Vikramarka**.
-- **13 New State Policies Unveiled:** CM Revanth Reddy rolled out **13 new progressive state policies** specifically designed to streamline ease of doing business, accelerate clearances, and incentivize high-value sectoral growth.
-- **Historic Ceremonies & Groundbreaking:** Day 1 also witnessed the unveiling of the **Telangana Thalli statue**, the inauguration of the **'Experience Telangana' pavilion** and **Raksha Expo**, and the groundbreaking ceremony for the **Gandhi Sarovar project** (around 1:24 PM).
-
----
-
-## 2. Built for Execution: The Deal Floor, G2B Desk & MoU Arenas
-
-Unlike conventional business conferences centered around speeches, the Invest Telangana Global Summit 2026 at Bharat Future City is engineered for **direct deal execution**:
-
-| Investor Format | Purpose & On-Site Execution |
-| :--- | :--- |
-| **The Deal Floor** | A dedicated **CEO-to-Minister** meeting space where global investors and state decision-makers sit across the same table to finalize investment commitments. |
-| **G2B (Government-to-Business) Desk** | An integrated on-site clearance and query desk allowing investors to interact directly with respective state department heads under one roof. |
-| **B2B Meetings & MoU Arenas** | Dedicated parallel zones running continuously for signing **Memorandums of Understanding (MoUs)** and conducting bilateral business networking. |
-
----
-
-## 3. Five Main Halls & The $3 Trillion Telangana 2047 Roadmap
-
-Across its three-day schedule, the summit hosts **52 sector sessions and 25 executive councils**. Today's Day 1 sessions run simultaneously across **five specialized halls**—*Engines of Telangana*, *The Wider Economy*, *Telangana Climate Conclave*, *Social Sector Forum*, and *The Telangana Stack*—covering four major pillars:
-
-1. **Core Tech & Manufacturing:** Deep-dive panels on **Semiconductors & Electronics**, **Artificial Intelligence (AI)**, and hyperscale **Data Centres**.
-2. **Bharat Future City & Green Infrastructure:** Dedicated tracks on **Bharat Future City Development**, **Housing & Urban Planning**, **Solar Energy**, **Green Power**, and **Drought-Proof Telangana** initiatives.
-3. **Global Capital & Agri-Tech:** High-level dialogues including **"Global Capital, Local Ground"** (channelling international funds into local infrastructure) and **"Seeds Capital of India"**.
-4. **Long-Term Vision — Telangana 2047:** Under **"Ideas for Telangana 2047: Inclusive Growth"**, policymakers and global economists mapped the roadmap to transform Telangana into a **$1 trillion economy by 2034** and a **$3 trillion economy by 2047**.
-
----
-
-## 4. Concurrent Public Expos Running All 3 Days
-
-Alongside executive deal-making, Bharat Future City is hosting major public and innovation showcases throughout the summit:
-
-- **Raksha Expo & Air Show:** Demonstrating India's and Telangana's rapidly expanding aerospace and defence manufacturing ecosystem.
-- **IndiaJoy – Comic Con & AVGC Pavilion:** Spotlighting Animation, Visual Effects, Gaming, and Comics (AVGC) talent.
-- **Startup Arena & Industrial Expo:** Showcasing breakthrough innovations from **Telangana's 3,200+ startups** alongside established global industrial giants.
-
----
-
-## 5. What "Pledge and Plot" & Future City Development Mean for Kadthal Real Estate
-
-For homebuyers and land investors, the most telling highlight of Day 1 is the direct focus on **Bharat Future City Development** and **Housing & Urban Planning** along South Hyderabad's growth corridor.
-
-As global corporations finalize MoUs on The Deal Floor for AI, semiconductor, defence, and life sciences campuses inside Bharat Future City, residential demand radiates immediately along **Srisailam Highway (NH-765)** toward **Kadthal**:
-
-- **15–20 Minute Proximity:** Kadthal sits directly on NH-765 just minutes from the Bharat Future City summit hub, placing it in the prime residential catchment zone for incoming executives and professionals.
-- **Freehold Plots vs. Corporate Leases:** While industrial zones inside Future City operate largely on institutional allocations, **DTCP & TS RERA approved open plots in Kadthal** offer clear, 100% freehold land ownership with spot registration.
-- **Brundavanam by Skandha Groups:** Strategically located near Maisigandi Maisamma Temple in Kadthal with **DTCP Approval (TLP NO. 87/2024/H)** and **TS RERA Registration (PO2400009081)**, Brundavanam features 40' & 33' blacktop roads, underground drainage, overhead water tank, Ac. 0.758 landscaped park, and 100% Vasthu-compliant plots.
-
-With Day 1 setting a decisive tone of **policies, pledges, and plotted growth**, securing legally sanctioned freehold land in Kadthal ahead of post-summit institutional expansion remains one of South Hyderabad's strongest long-term wealth strategies.
-    `
-  },
-  {
-    id: 'telangana-rising-global-summit-2026-future-city',
-    slug: 'telangana-rising-global-summit-2026-future-city',
-    title: 'Telangana Rising Global Summit 2026 at Bharat Future City: ₹3 Lakh Crore Mega Investments, 50 Global Giants & What It Means for Open Plots in Kadthal',
-    subtitle: 'December 7–9 Landmark Global Conclave Across 500 Acres in Bharat Future City Unlocks Historic Real Estate Appreciation Along Srisailam Highway (NH-765)',
-    category: 'Telangana Future City & Global Summit',
-    categorySlug: 'telangana-future-city',
-    author: 'Skandha Research Desk',
-    authorRole: 'Economic & Plotted Corridor Analyst',
-    publishedDate: 'November 2026',
-    dateIso: '2026-11-26',
-    readTime: '9 min read',
-    coverImage: '/assets/bharat_future_city_summit_venue.jpg',
-    ogImage: 'https://skandhagroups.co.in/assets/bharat_future_city_summit_venue.jpg',
-    tags: [
-      'Telangana Rising Global Summit 2026',
-      'Bharat Future City',
-      'Future City Hyderabad',
-      'Invest Telangana',
-      'Srisailam Highway',
-      'Kadthal Plots',
-      'DTCP Approved',
-      'Skandha Group',
-      'Brundavanam',
-      '3 Lakh Crores Investment'
-    ],
-    keywords: 'skandhagroups, skandhagroups.co.in, Telangana Rising Global Summit 2026, Bharat Future City, Invest Telangana, Telangana Future City Global Summit, 300000 crores investment telangana, future city open plots, srisailam highway open plots, open plots in srisailam highway, kadthal open plots, dtcp approved plots kadthal, brundavanam kadthal, Revanth Reddy Future City summit, 500 acres summit venue, skandha group, skandha groups',
-    featured: true,
-    excerpt: 'Telangana Rising Global Summit 2026 is officially set for December 7–9 across 500 acres in Bharat Future City. With ₹3 Lakh Crores in expected investments from 50 global companies, discover how this historic milestone triggers unprecedented property appreciation for DTCP approved open plots in Kadthal along Srisailam Highway.',
-    metaDescription: 'Telangana Rising Global Summit 2026 at Bharat Future City: ₹3 Lakh Crore investments, 50 global companies, and massive real estate appreciation for DTCP plots in Kadthal on Srisailam Highway.',
-    highlights: [
-      'Official Conclave Dates: December 7, 8, 9, 2026 at Bharat Future City under the theme \'Invest Telangana\' and motto \'Growing Together, Leading Tomorrow\'.',
-      'Colossal 500-Acre Venue: 2,000-delegate Grand Plenary Hall, 6 specialized session halls, MVIP lounge, video tunnel exhibits, and 10,000 police security.',
-      '₹3,00,000 Crore Investment Windfall: 50 global firms participating, with 14 companies already sealing ₹1 Lakh Crore MoUs and 36 more in final talks.',
-      'Global Representation: Over 44 nations sending official delegations across 27 high-impact plenary, tech, and economic sessions.',
-      'Technological & Cultural Iconography: State-of-the-art AI humanoid robots welcoming dignitaries, a monumental Telangana Thalli statue, and green Carbon Credit vision document.',
-      'Kadthal Real Estate Inflection: Located just 15–20 minutes from Bharat Future City, DTCP approved plots in Kadthal (Brundavanam by Skandha Group) offer unprecedented capital appreciation.'
-    ],
-    faqs: [
-      {
-        question: 'What is the Telangana Rising Global Summit 2026?',
-        answer: 'The Telangana Rising Global Summit 2026 is the Government of Telangana’s flagship international investment conclave themed \'Invest Telangana\'. Held under the leadership of Chief Minister A. Revanth Reddy, it brings together global corporations, heads of state, diplomats, and investors to drive high-impact economic growth and technology partnerships.'
-      },
-      {
-        question: 'When and where is the Telangana Rising Global Summit 2026 taking place?',
-        answer: 'The summit is taking place on December 7, 8, and 9, 2026 across a sprawling 500-acre purpose-built venue in Bharat Future City (also known as the Fourth City) in South Hyderabad.'
-      },
-      {
-        question: 'How much investment is expected at the Telangana Rising Global Summit?',
-        answer: 'Total investments are projected to reach ₹3,00,000 Crores (₹3 Lakh Crores). Already, 14 major corporations have committed to ₹1 Lakh Crore in MoUs, while negotiations with an additional 36 global and Indian conglomerates are in final stages.'
-      },
-      {
-        question: 'How does the summit at Bharat Future City impact land prices in Kadthal?',
-        answer: 'Kadthal is situated directly along Srisailam Highway (NH-765) just 15 to 20 minutes from the 500-acre summit venue. As global companies set up operations in Bharat Future City, demand for freehold residential land and villa communities in Kadthal is experiencing an immediate surge, with annual land appreciation projected between 25% and 35%.'
-      },
-      {
-        question: 'Why invest in Brundavanam by Skandha Group in Kadthal ahead of the summit?',
-        answer: 'Brundavanam offers 100% legally clear, government-sanctioned DTCP layout approval (TLP NO. 87/2024/H) and TS RERA registration (PO2400009081). With wide 40ft and 33ft blacktop roads, underground drainage, overhead water tank, park, and immediate spot registration, it guarantees safe freehold ownership while enjoying highest capital gains from Future City growth.'
-      }
-    ],
-    content: `
-## A Defining Moment for South Hyderabad: Telangana Rising Global Summit 2026
-
-Telangana is on the threshold of an unprecedented economic breakthrough. Under the visionary stewardship of Chief Minister **A. Revanth Reddy** and the Government of Telangana, the official dates for the grand **Telangana Rising Global Summit 2026** have been unveiled: **December 7, 8, and 9, 2026**.
-
-The chosen location speaks volumes about the state’s long-term economic destiny: the summit will be hosted directly at **Bharat Future City (The Fourth City)**, spanning an astounding **500 acres**.
-
-Bearing the definitive theme **"Invest Telangana"** and the guiding motto **"Growing Together, Leading Tomorrow"**, this marquee summit serves as the international launchpad for South Hyderabad’s emergence as Asia’s fastest-growing technology, life sciences, green manufacturing, and urban innovation capital.
-
----
-
-## ₹3,00,000 Crores at Stake: 50 Global Conglomerates Ready to Invest
-
-The scale of capital flowing into Telangana during this summit is staggering. According to official reports:
-
-- **₹3 Lakh Crores (₹3,00,000 Crores)** in total investment commitments are projected to be formalized.
-- **50 Global & National Titans:** Over 50 blue-chip multinational corporations and domestic industrial powerhouses are participating with concrete project proposals.
-- **₹1,00,000 Crore Already Inked:** 14 major companies have already completed preliminary understandings and initial MoUs worth a massive ₹1 Lakh Crore.
-- **36 More Pacts in Final Stages:** Advanced negotiations with 36 other multi-billion-dollar conglomerates are being finalized for signing during the three-day conclave.
-- **Global Footprint:** High-level trade delegations, corporate captains, and diplomats from **44 countries** are arriving in Hyderabad to participate.
-- **27 High-Impact Thematic Sessions:** Covering Artificial Intelligence, Next-Gen Pharmaceuticals, Aerospace & Defense, Green Mobility, Clean Energy, and Mega Logistics.
-
-| Summit Parameter | Official Specifications & Highlights |
-| :--- | :--- |
-| **Event Name** | **Telangana Rising Global Summit 2026** |
-| **Official Dates** | **December 7, 8, 9, 2026** |
-| **Summit Venue** | **Bharat Future City (Fourth City), South Hyderabad** |
-| **Venue Campus Size** | **500 Acres** dedicated international summit zone |
-| **Summit Theme** | **INVEST TELANGANA — Growing Together, Leading Tomorrow** |
-| **Projected Investment Value** | **₹3,00,000 Crores (₹3 Lakh Crores)** |
-| **Participating Companies** | **50 Global & National Conglomerates** (14 Initial + 36 Final) |
-| **International Delegations** | **44 Nations** worldwide |
-| **Working Sessions** | **27 Thematic & Sectoral Panels** |
-| **Convention Facilities** | 2,000-seat Plenary Hall, 6 Parallel Session Halls, MVIP Lounges |
-| **Security Deployment** | **10,000 Police Personnel** & multi-tier perimeter grid |
-
----
-
-## Inside the 500-Acre Summit Campus at Bharat Future City
-
-The Telangana government is developing a state-of-the-art international convention complex within Bharat Future City to host world leaders and corporate chiefs:
-
-1. **2,000-Capacity Grand Plenary Arena:** Designed for grand inaugural keynotes, presidential addresses, and multilateral pact announcements.
-2. **6 Specialized Thematic Session Halls:** Custom-engineered acoustic auditoriums for concurrent panel deliberations on Life Sciences, Tech, AI, and Capital Funding.
-3. **Dedicated MVIP Suites & Video Tunnels:** Immersive digital corridors showcasing Telangana's industrial vision and cultural tapestry.
-4. **Cultural Landmark — Telangana Thalli Statue:** Chief Minister Revanth Reddy has directed the installation of a monumental **Telangana Thalli statue** prominently at the summit grounds, celebrating the heritage and resilience of the state.
-5. **AI-Powered Welcoming Robots:** Showcasing the future today, state-of-the-art humanoid robots will receive international delegates and dignitaries at the main reception.
-6. **Government Vision Document on Carbon Credits:** A comprehensive roadmap outlining Telangana’s transition to a net-zero green economy and international carbon trading desk will be officially released.
-
----
-
-## Why the Summit Ignites an Unstoppable Real Estate Surge in Kadthal
-
-Whenever a global summit of this magnitude is hosted at a newly developing greenfield mega city, the economic impact radiates outward along the primary transit highway.
-
-The host venue — **Bharat Future City** — is located right in the southern growth quadrant, directly accessible via **National Highway 765 (Srisailam Highway)** and link networks to Nagarjuna Sagar Highway.
-
-The single biggest beneficiary of this unprecedented development is **Kadthal**:
-
-### 1. The 15–20 Minute Golden Commute Radius
-Kadthal is situated directly along NH-765, positioned just **15 to 20 minutes from the 500-acre Future City summit campus**. In global real estate planning, the 15-to-20-minute commuter zone around a mega economic cluster consistently yields the highest residential property appreciation.
-
-### 2. Corporate Campuses vs. Freehold Residential Villas
-While Bharat Future City itself will accommodate high-density IT parks, life sciences laboratories, artificial intelligence centres, and government institutional campuses on long-term corporate leases, **where will the executives, scientists, and senior leaders live?**
-
-They will live in **private, freehold, low-density plotted communities and luxury villas** along the immediate green corridor — with Kadthal leading as the preferred luxury residential hub.
-
-### 3. Transit Infrastructure Acceleration
-The summit has accelerated government execution of key transit lifelines:
-- **NH-765 (Srisailam Highway) 4-Lane Widening:** Delivering rapid, signal-free access from Outer Ring Road (ORR Exit 14) and Shamshabad International Airport directly to Kadthal in 30–35 minutes.
-- **Regional Ring Road (RRR) Intersection:** The southern alignment of the 340-km RRR intersects near Kadthal, connecting Srisailam Highway directly to Sagar Highway, Bengaluru Highway (NH-44), and Vijayawada Highway (NH-65).
-- **Metro Rail & Dedicated Rapid Transit Links:** Feasibility alignments connecting the airport to Future City are being expedited.
-
----
-
-## Freehold Open Plots vs High-Density City Apartments
-
-Discerning homebuyers and high-net-worth investors are decisively pivoting away from saturated concrete towers toward **sanctioned freehold open plots** in South Hyderabad:
-
-| Feature / Metric | Kadthal DTCP Freehold Plots (Brundavanam) | West Hyderabad / Central Apartments |
-| :--- | :--- | :--- |
-| **Ownership Nature** | **100% Freehold Land Ownership** (Immediate Spot Registration) | Undivided Share of Land (UDS) / Depreciating Slab |
-| **Entry Capital** | Highly accessible; maximum future growth runway | High capital lock-in (₹1.50 Cr – ₹2.50 Cr+) |
-| **Annual Value Appreciation** | **25% – 35% Projected Post-Summit Growth** | 6% – 8% slower appreciation / rental yields |
-| **Living Environment** | Elevated natural terrain, pure red soil, fresh air, low density | High pollution, severe vehicular congestion, noise |
-| **Customization** | Build your bespoke family villa when desired | Fixed structural layout with rising maintenance levies |
-
----
-
-## Project Spotlight: Brundavanam by Skandha Groups at Kadthal
-
-As South Hyderabad prepares to welcome the world, **Skandha Groups** provides investors with the safest, highest-yielding plotted community in the corridor: **Brundavanam at Kadthal**.
-
-Strategically positioned near the iconic Maisigandi Maisamma Temple along the Srisailam Highway corridor, Brundavanam represents the gold standard in DTCP-approved plotted developments:
-
-### Verified Regulatory Credentials:
-- **DTCP Sanction Order:** **TLP NO. 87/2024/H**
-- **TS RERA Registration:** **PO2400009081**
-- **Title Guarantee:** 100% legally clear, litigation-free freehold title with immediate spot registration.
-- **Bank Loan Ready:** Fully approved by premier financial institutions for attractive plot purchase loans.
-
-### World-Class Venture Infrastructure:
-- **Wide Roads:** 40-foot and 33-foot heavy-duty blacktop (BT) internal roads with kerbing stones.
-- **Green Spaces:** Dedicated Ac. 0.758 cents landscaped central recreation park and children\'s play zone.
-- **Utilities Installed:** Overhead water storage tank with dedicated distribution piping to every individual plot.
-- **Drainage & Power:** Concealed underground drainage networks, modern electrical transformers, and street lighting.
-- **100% Vasthu Design:** Meticulously surveyed and demarcated plots engineered for prosperity and health.
-
----
-
-## The Investor Action Plan: Why Early Action Before December Matters
-
-Real estate history proves that the greatest wealth is generated by investors who take positions **before** major international milestones occur.
-
-Once the **Telangana Rising Global Summit 2026** concludes on December 9 with ₹3 Lakh Crores in inked agreements, institutional funds, corporate developers, and NRI buyers will aggressively bid up land prices throughout the Srisailam Highway–Kadthal belt.
-
-**The window of opportunity to secure premium DTCP-approved plots at current entry valuations is right now.**
-
-Contact **Skandha Groups** today to schedule your complimentary site visit to **Brundavanam, Kadthal** and be part of South Hyderabad\'s golden economic era.
-    `
-  },
-  {
     id: 'telangana-future-city-master-plan',
     slug: 'telangana-future-city-kadthal-impact',
     title: 'Telangana Future City Master Plan Ready: Singapore’s DP Architects Designs 1.80 Lakh Acre Mega City — What It Means for Open Plots on Srisailam Highway & Kadthal',
@@ -443,8 +138,8 @@ Contact **Skandha Groups** today to schedule your complimentary site visit to **
     categorySlug: 'telangana-future-city',
     author: 'Skandha Research Desk',
     authorRole: 'Infrastructure & Real Estate Analyst',
-    publishedDate: 'November 2026',
-    dateIso: '2026-11-14',
+    publishedDate: 'December 18, 2026',
+    dateIso: '2026-12-18',
     readTime: '8 min read',
     coverImage: '/assets/telangana_future_city_master_plan.jpg',
     ogImage: 'https://skandhagroups.co.in/assets/telangana_future_city_master_plan.jpg',
@@ -598,8 +293,8 @@ Once the groundbreaking ceremonies and FCDA infrastructure tenders are awarded, 
     categorySlug: 'srisailam-highway-future-city',
     author: 'Skandha Research Desk',
     authorRole: 'Real Estate Analyst',
-    publishedDate: 'November 2026',
-    dateIso: '2026-11-01',
+    publishedDate: 'December 14, 2026',
+    dateIso: '2026-12-14',
     readTime: '7 min read',
     coverImage: '/assets/brundavanam_boulevard.webp',
     ogImage: 'https://skandhagroups.co.in/assets/brundavanam_boulevard.webp',
@@ -694,8 +389,8 @@ For investors seeking secure, high-yield land assets, **Brundavanam at Kadthal**
     categorySlug: 'kadthal-open-plots',
     author: 'Skandha Field Research',
     authorRole: 'Regional Property Specialist',
-    publishedDate: 'November 2026',
-    dateIso: '2026-11-05',
+    publishedDate: 'December 11, 2026',
+    dateIso: '2026-12-11',
     readTime: '6 min read',
     coverImage: '/assets/brundavanam_maisigandi_temple.webp',
     ogImage: 'https://skandhagroups.co.in/assets/brundavanam_maisigandi_temple.webp',

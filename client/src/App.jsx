@@ -76,6 +76,21 @@ function PublicLayout({ settings }) {
           <Route path="/blogs/sagar-highway-open-plots-growth" element={<Navigate to="/blogs/srisailam-highway-real-estate-investment" replace />} />
           <Route path="/blogs/dtcp-approved-plots-telangana-guide" element={<Navigate to="/blogs/kadthal-residential-open-plots-guide" replace />} />
           <Route path="/blogs/skandha-group-brundavanam-real-estate-vision" element={<Navigate to="/blogs/kadthal-residential-open-plots-guide" replace />} />
+          <Route path="/blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city" element={<Navigate to="/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore" replace />} />
+          <Route path="/blogs/telangana-rising-global-summit-2026-future-city" element={<Navigate to="/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore" replace />} />
+          {/* Consolidate programmatic doorway slugs into primary pillar landing pages */}
+          <Route path="/blogs/open-plots-near-future-city" element={<Navigate to="/open-plots-near-future-city" replace />} />
+          <Route path="/blogs/future-city-open-plots" element={<Navigate to="/open-plots-near-future-city" replace />} />
+          <Route path="/blogs/bharat-future-city-open-plots" element={<Navigate to="/open-plots-near-future-city" replace />} />
+          <Route path="/blogs/telangana-future-city-plots" element={<Navigate to="/open-plots-near-future-city" replace />} />
+          <Route path="/blogs/future-city-hyderabad-plots" element={<Navigate to="/open-plots-near-future-city" replace />} />
+          <Route path="/blogs/open-plots-in-kadthal" element={<Navigate to="/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/open-plots-near-by-kadthal" element={<Navigate to="/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/kadthal-open-plots-for-sale" element={<Navigate to="/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/villa-plots-in-kadthal" element={<Navigate to="/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/plots-near-maisigandi-temple-kadthal" element={<Navigate to="/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/dtcp-approved-plots-in-kadthal" element={<Navigate to="/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/plots-near-regional-ring-road-kadthal" element={<Navigate to="/plots-on-srisailam-highway" replace />} />
           <Route path="/blogs/:slug" element={<BlogDetailPage settings={settings} />} />
           <Route path="/blog" element={<Navigate to="/blogs" replace />} />
 

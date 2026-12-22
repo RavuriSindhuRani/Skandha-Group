@@ -26,8 +26,6 @@ const SPA_ROUTES = [
   'contact',
   'blogs',
   'blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore',
-  'blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city',
-  'blogs/telangana-rising-global-summit-2026-future-city',
   'blogs/telangana-future-city-kadthal-impact',
   'blogs/srisailam-highway-real-estate-investment',
   'blogs/kadthal-residential-open-plots-guide',
@@ -234,32 +232,6 @@ const STATIC_SEO_CONFIG = {
       { name: 'Home', item: `${BASE_URL}/` },
       { name: 'Blogs', item: `${BASE_URL}/blogs/` },
       { name: 'Global Summit 2026 Wrap-Up: ₹9.70L Cr', item: `${BASE_URL}/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore/` }
-    ]
-  },
-  'blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city': {
-    title: 'Invest Telangana Global Summit 2026 Day 1 at Bharat Future City: "Pledge and Plot" & 13 New Policies | Skandha Groups',
-    description: 'Day 1 of Invest Telangana Global Summit 2026 at Bharat Future City: "Pledge and Plot" theme, 13 new policies, 4,000 delegates, $3 trillion 2047 roadmap, and impact on DTCP open plots in Kadthal.',
-    keywords: 'skandhagroups, skandhagroups.co.in, Bharat Future City, Invest Telangana Global Summit 2026, Pledge and Plot, From Pledge to Product, Future City Hyderabad open plots, Telangana 2047 3 trillion economy, 13 new state policies telangana, kadthal open plots, srisailam highway open plots, dtcp approved plots kadthal, brundavanam kadthal, skandha groups',
-    canonical: `${BASE_URL}/blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city/`,
-    ogImage: `${BASE_URL}/assets/telangana_future_city_master_plan.jpg`,
-    robots: 'index, follow',
-    breadcrumbs: [
-      { name: 'Home', item: `${BASE_URL}/` },
-      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Bharat Future City Summit Day 1', item: `${BASE_URL}/blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city/` }
-    ]
-  },
-  'blogs/telangana-rising-global-summit-2026-future-city': {
-    title: 'Telangana Rising Global Summit 2026 at Bharat Future City: ₹3 Lakh Crore Mega Investments | Skandha Groups',
-    description: 'Telangana Rising Global Summit 2026 at Bharat Future City across 500 acres. ₹3 Lakh Crore investments, 50 global companies, and major real estate appreciation for DTCP plots in Kadthal on Srisailam Highway.',
-    keywords: 'skandhagroups, skandhagroups.co.in, Telangana Rising Global Summit 2026, Bharat Future City, Invest Telangana, Telangana Future City Global Summit, 300000 crores investment telangana, future city open plots, srisailam highway open plots, open plots in srisailam highway, kadthal open plots, dtcp approved plots kadthal, brundavanam kadthal, Revanth Reddy Future City summit, 500 acres summit venue, skandha group, skandha groups',
-    canonical: `${BASE_URL}/blogs/telangana-rising-global-summit-2026-future-city/`,
-    ogImage: `${BASE_URL}/assets/telangana_rising_global_summit_2026.jpg`,
-    robots: 'index, follow',
-    breadcrumbs: [
-      { name: 'Home', item: `${BASE_URL}/` },
-      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Telangana Rising Global Summit 2026', item: `${BASE_URL}/blogs/telangana-rising-global-summit-2026-future-city/` }
     ]
   },
   'blogs/srisailam-highway-real-estate-investment': {

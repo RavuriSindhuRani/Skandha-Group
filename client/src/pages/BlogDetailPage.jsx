@@ -480,6 +480,32 @@ export default function BlogDetailPage({ settings }) {
               </div>
             </div>
 
+            {/* Pillar Page Topic-Cluster Internal Links */}
+            <div className="mt-10 p-5 sm:p-6 bg-orange-50/70 border border-orange-200 rounded-xl">
+              <p className="text-xs font-bold uppercase tracking-wider text-brand-orange mb-2">
+                Explore Sanctioned Open Plots
+              </p>
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Looking for clear-title land in South Hyderabad? Explore our{' '}
+                <Link to="/open-plots-near-future-city" className="text-brand-orange font-semibold hover:underline">
+                  DTCP-approved open plots near Future City
+                </Link>
+                , check{' '}
+                <Link to="/open-plots-in-kadthal" className="text-brand-orange font-semibold hover:underline">
+                  open plots in Kadthal
+                </Link>
+                , compare{' '}
+                <Link to="/plots-on-srisailam-highway" className="text-brand-orange font-semibold hover:underline">
+                  plots on Srisailam Highway (NH-765)
+                </Link>
+                , or view the{' '}
+                <Link to="/brundavanam-kadthal" className="text-brand-orange font-semibold hover:underline">
+                  Brundavanam venture in Kadthal
+                </Link>
+                {' '}(DTCP TLP NO. 87/2024/H | TS RERA PO2400009081).
+              </p>
+            </div>
+
             {/* Interactive FAQs Accordion (If Present) */}
             {blog.faqs && blog.faqs.length > 0 && (
               <div className="mt-14 pt-8 border-t border-slate-200">
