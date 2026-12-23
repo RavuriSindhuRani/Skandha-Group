@@ -170,10 +170,34 @@
     </image:image>
   </url>
 
-  <!-- 10. Invest Telangana Global Summit 2026 Wrap-Up Blog -->
+  <!-- 10. Plots Near Regional Ring Road Blog -->
   <url>
-    <loc>https://skandhagroups.co.in/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://skandhagroups.co.in/blogs/plots-near-regional-ring-road-kadthal/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/route_map.webp</image:loc>
+      <image:title>Plots Near Regional Ring Road in Kadthal - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 10a. DTCP Approved Plots in Kadthal Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/dtcp-approved-plots-in-kadthal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/about_venture_entrance.webp</image:loc>
+      <image:title>DTCP Approved Plots in Kadthal Spot Registration &amp; RERA Guide - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 10b. Invest Telangana Global Summit 2026 Wrap-Up Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/future-city-open-plots/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -182,10 +206,34 @@
     </image:image>
   </url>
 
+  <!-- 10b. Invest Telangana Global Summit 2026 Day 1 at Bharat Future City Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/open-plots-near-future-city/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/telangana_future_city_master_plan.jpg</image:loc>
+      <image:title>Invest Telangana Global Summit 2026 Day 1 at Bharat Future City - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
+  <!-- 10c. Telangana Rising Global Summit 2026 Blog -->
+  <url>
+    <loc>https://skandhagroups.co.in/blogs/kadthal-open-plots-for-sale/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://skandhagroups.co.in/assets/telangana_rising_global_summit_2026.jpg</image:loc>
+      <image:title>Telangana Rising Global Summit 2026 at Bharat Future City - Skandha Groups</image:title>
+    </image:image>
+  </url>
+
   <!-- 11. Telangana Future City Blog -->
   <url>
-    <loc>https://skandhagroups.co.in/blogs/telangana-future-city-kadthal-impact/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://skandhagroups.co.in/blogs/telangana-future-city-plots/</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -196,8 +244,8 @@
 
   <!-- 12. Srisailam Highway Blog -->
   <url>
-    <loc>https://skandhagroups.co.in/blogs/srisailam-highway-real-estate-investment/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://skandhagroups.co.in/blogs/srisailam-highway-open-plots/</loc>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -208,8 +256,8 @@
 
   <!-- 13. Kadthal Residential Plots Blog -->
   <url>
-    <loc>https://skandhagroups.co.in/blogs/kadthal-residential-open-plots-guide/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://skandhagroups.co.in/blogs/open-plots-in-kadthal/</loc>
+    <lastmod>2026-11-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>

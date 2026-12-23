@@ -6,16 +6,175 @@
 
 export const BLOGS_DATA = [
   {
-    id: 'invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore',
-    slug: 'invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore',
-    title: 'Invest Telangana Global Summit 2026 Wraps Up with ₹9.70 Lakh Crore Commitments & 3.1 Lakh Jobs at Bharat Future City — What It Means for Kadthal Plots',
+    id: 'plots-near-regional-ring-road-kadthal',
+    slug: 'plots-near-regional-ring-road-kadthal',
+    title: 'Plots Near Regional Ring Road | Kadthal & Srisailam Highway Growth',
+    subtitle: 'How the Southern Regional Ring Road (RRR) & NH-765 Expansion Connect Kadthal, Shamshabad Airport & Bharat Future City Into Hyderabad’s High-ROI Plotted Corridor',
+    category: 'Srisailam Highway & Future City',
+    categorySlug: 'srisailam-highway-future-city',
+    author: 'Skandha Research Desk',
+    authorRole: 'Infrastructure & Plotted Corridor Analyst',
+    publishedDate: 'December 22, 2026',
+    dateIso: '2026-12-22',
+    readTime: '6 min read',
+    coverImage: '/assets/route_map.webp',
+    ogImage: 'https://skandhagroups.co.in/assets/route_map.webp',
+    tags: [
+      'Plots Near Regional Ring Road',
+      'RRR Hyderabad Plots',
+      'Kadthal Open Plots',
+      'Srisailam Highway',
+      'Villa Plots in Kadthal',
+      'Bharat Future City',
+      'DTCP Approved',
+      'Brundavanam'
+    ],
+    keywords: 'skandhagroups, skandhagroups.co.in, plots near regional ring road, rrr hyderabad plots, kadthal plots price, villa plots in kadthal, open plots near shamshabad airport, open plots in kadthal, srisailam highway open plots, dtcp approved plots in kadthal, brundavanam kadthal, skandha groups',
+    featured: true,
+    excerpt: 'With the Southern Regional Ring Road (RRR) and Srisailam Highway (NH-765) anchoring South Hyderabad’s infrastructure boom, discover why plots near Regional Ring Road in Kadthal offer strong long-term appreciation.',
+    metaDescription: 'Explore plots near Regional Ring Road (RRR) in Kadthal on Srisailam Highway. Learn how RRR, Shamshabad Airport & Bharat Future City drive demand for DTCP approved villa plots at Brundavanam.',
+    highlights: [
+      'Southern RRR Connectivity: Links Srisailam Highway (NH-765), Sagar Highway (NH-565), and Bangalore Highway, placing Kadthal at a strategic multi-highway junction.',
+      'Shamshabad Airport & ORR Access: Seamless connectivity to Rajiv Gandhi International Airport and Outer Ring Road Exit 14 (Tukkuguda).',
+      'Proximity to Bharat Future City: Just 15–20 minutes from the 1.80 lakh-acre Telangana Future City zone.',
+      'Clear-Title Villa Plots: Brundavanam by Skandha Groups offers DTCP (TLP No. 87/2024/H) & TS RERA (PO2400009081) approved open plots with spot registration.'
+    ],
+    faqs: [
+      {
+        question: 'Why are plots near the Regional Ring Road (RRR) in Kadthal in high demand?',
+        answer: 'Kadthal sits directly on Srisailam Highway (NH-765) within the Southern Regional Ring Road influence zone and close to Bharat Future City, giving buyers both highway frontage and multi-corridor connectivity.'
+      },
+      {
+        question: 'Are the plots near RRR in Kadthal DTCP and TS RERA approved?',
+        answer: 'Yes. Brundavanam by Skandha Groups in Kadthal is fully approved under DTCP (TLP No. 87/2024/H) and TS RERA (PO2400009081) with 100% clear title and spot registration.'
+      },
+      {
+        question: 'How far is Brundavanam Kadthal from Shamshabad Airport and ORR?',
+        answer: 'Brundavanam enjoys smooth signal-free access along Srisailam Highway (NH-765) connecting ORR Exit 14 (Tukkuguda) and Rajiv Gandhi International Airport at Shamshabad.'
+      }
+    ],
+    content: `
+## Why the Regional Ring Road (RRR) Is Redefining Kadthal Real Estate
+
+Hyderabad’s growth story has historically followed its ring roads—first the Inner Ring Road, then the Outer Ring Road (ORR), and now the **Regional Ring Road (RRR)**. For homebuyers and investors evaluating **plots near Regional Ring Road**, the **Kadthal – Srisailam Highway (NH-765)** stretch stands out for combining clear-title residential layouts with direct proximity to **Bharat Future City**.
+
+---
+
+## Multi-Corridor Connectivity Around Kadthal
+
+| Infrastructure Driver | Strategic Advantage for Kadthal Plot Buyers |
+| :--- | :--- |
+| **Southern Regional Ring Road (RRR)** | Connects NH-765 (Srisailam Highway) with NH-565 (Sagar Highway) and NH-44 |
+| **Srisailam Highway (NH-765)** | Direct 4-lane highway corridor from ORR Exit 14 (Tukkuguda) to Kadthal |
+| **Bharat Future City** | Planned 1.80 lakh-acre economic & technology hub nearby |
+| **Shamshabad International Airport** | Convenient drive via Srisailam Highway and ORR |
+
+---
+
+## What to Look for in Villa Plots in Kadthal
+
+When comparing **Kadthal plots price** and long-term appreciation potential, location alone is not enough. Buyers should prioritize:
+
+1. **Statutory Approvals:** Verify **DTCP (TLP No. 87/2024/H)** and **TS RERA (PO2400009081)** sanctions before booking.
+2. **Internal Infrastructure:** Look for **40-feet and 33-feet BT roads**, underground drainage, avenue plantation, and 24/7 gated security.
+3. **Vasthu & Registration Readiness:** Ensure **100% Vasthu-compliant** plot orientations, immediate **spot registration**, and **bank loan eligibility**.
+
+---
+
+## Explore Brundavanam Open Plots in Kadthal
+
+Located near **Maisigandi Temple** along **Srisailam Highway (NH-765)**, **Brundavanam by Skandha Groups** offers ready-for-registration open and villa plots designed for families and long-term investors alike.
+
+- [Explore Interactive 2D/3D Plot Layout](/plots/)
+- [View Brundavanam Project Details](/projects/)
+- [Book a Guided Site Visit](/contact/)
+`
+  },
+  {
+    id: 'dtcp-approved-plots-in-kadthal',
+    slug: 'dtcp-approved-plots-in-kadthal',
+    title: 'DTCP Approved Plots in Kadthal | Spot Registration & RERA Guide',
+    subtitle: 'Complete Buyer Checklist for Verifying DTCP (TLP No. 87/2024/H), TS RERA (PO2400009081), 100% Vasthu Layout & Bank Loan Eligibility in Kadthal',
+    category: 'Kadthal Open Plots',
+    categorySlug: 'kadthal-open-plots',
+    author: 'Skandha Legal & Advisory Desk',
+    authorRole: 'DTCP & RERA Compliance Specialist',
+    publishedDate: 'December 17, 2026',
+    dateIso: '2026-12-17',
+    readTime: '6 min read',
+    coverImage: '/assets/about_venture_entrance.webp',
+    ogImage: 'https://skandhagroups.co.in/assets/about_venture_entrance.webp',
+    tags: [
+      'DTCP Approved Plots in Kadthal',
+      'TS RERA Approved Plots',
+      'Spot Registration',
+      'TLP No 87/2024/H',
+      'PO2400009081',
+      'Open Plots in Kadthal',
+      'Skandha Groups',
+      'Brundavanam'
+    ],
+    keywords: 'skandhagroups, skandhagroups.co.in, dtcp approved plots in kadthal, ts rera approved plots kadthal, open plots in kadthal, kadthal open plots for sale, spot registration open plots kadthal, 100% vasthu compliant open plots, tlp no 87/2024/h, po2400009081, brundavanam kadthal, skandha groups',
+    featured: true,
+    excerpt: 'Planning to buy open plots in Kadthal? Use this practical legal checklist to verify DTCP layout approval, TS RERA registration, Vasthu orientation, and bank loan eligibility before registration.',
+    metaDescription: 'Buyer guide to DTCP approved plots in Kadthal (TLP No. 87/2024/H) and TS RERA (PO2400009081). Verify clear title, spot registration, and bank loan eligibility at Brundavanam.',
+    highlights: [
+      'DTCP Final Layout Verification: Confirm TLP No. 87/2024/H for sanctioned road widths, parks, and open spaces.',
+      'TS RERA Registration: Verify PO2400009081 for transparent project disclosures and buyer protection.',
+      'Spot Registration & Bank Loans: Clear-title documentation enables immediate registration and institutional home/plot loans.',
+      'Gated Community Standards: 40’ & 33’ blacktop roads, underground utilities, landscaped parks, and 100% Vasthu compliance.'
+    ],
+    faqs: [
+      {
+        question: 'What are the official approval numbers for Brundavanam in Kadthal?',
+        answer: 'Brundavanam by Skandha Groups is approved by DTCP with TLP No. 87/2024/H and registered under TS RERA with ID PO2400009081.'
+      },
+      {
+        question: 'Why should buyers choose DTCP and TS RERA approved plots in Kadthal?',
+        answer: 'DTCP and TS RERA approvals guarantee legal land conversion, sanctioned 40-feet and 33-feet road widths, reserved open spaces, clear title transfer, and bank loan eligibility.'
+      },
+      {
+        question: 'Is spot registration available for open plots at Brundavanam?',
+        answer: 'Yes. Every available plot at Brundavanam in Kadthal comes with 100% clear title and is ready for immediate spot registration.'
+      }
+    ],
+    content: `
+## Why Legal Verification Comes First When Buying Open Plots in Kadthal
+
+As Kadthal emerges as one of South Hyderabad’s fastest-growing plotted markets near **Bharat Future City** and **Srisailam Highway (NH-765)**, buyers are presented with dozens of layouts. Choosing **DTCP approved plots in Kadthal** with active **TS RERA** registration protects your capital and ensures smooth resale or construction in the future.
+
+---
+
+## 5-Point Verification Checklist for Kadthal Plot Buyers
+
+1. **Check the DTCP Technical Layout Permit (TLP):** Always verify the official TLP number (for **Brundavanam**: **TLP No. 87/2024/H**) to confirm sanctioned road widths, parks, and boundary demarcation.
+2. **Verify TS RERA Registration:** Check the Telangana RERA ID (**PO2400009081**) for authentic promoter and project disclosures.
+3. **Inspect Road Widths & Amenities:** Sanctioned layouts feature **40-feet and 33-feet BT roads**, underground drainage, water lines, and designated park areas.
+4. **Confirm 100% Clear Title & Spot Registration:** Ensure link documents are verified and the plot is eligible for **immediate spot registration**.
+5. **Check Bank Loan Eligibility:** Approved DTCP + TS RERA layouts qualify for **bank loan facilities**, giving buyers an added layer of legal due diligence.
+
+---
+
+## Brundavanam by Skandha Groups: Built on Transparency
+
+At **Brundavanam** near **Maisigandi Temple, Kadthal**, every plot is **100% Vasthu compliant**, backed by **DTCP (TLP No. 87/2024/H)** and **TS RERA (PO2400009081)** approvals, and viewable live in our interactive 2D and 3D layout explorer.
+
+- [Inspect Live Plot Availability in 2D & 3D](/plots/)
+- [Read About Kadthal Open Plots](/open-plots-in-kadthal/)
+- [Schedule a Site Visit with Skandha Groups](/contact/)
+`
+  },
+  {
+    id: 'future-city-open-plots',
+    slug: 'future-city-open-plots',
+    title: 'Future City Open Plots | Invest Telangana Global Summit ₹9.70 Lakh Crore',
     subtitle: '304 Agreements, ₹4.30 Lakh Crore in Data Centres, ₹2.40 Lakh Crore in Power & Energy, and ₹1.40 Lakh Crore Under Sreekaram Transform South Hyderabad & Srisailam Highway Real Estate',
     category: 'Telangana Future City & Global Summit',
     categorySlug: 'telangana-future-city',
     author: 'Skandha Research Desk',
     authorRole: 'Economic & Plotted Corridor Analyst',
-    publishedDate: 'December 21, 2026',
-    dateIso: '2026-12-21',
+    publishedDate: 'December 12, 2026',
+    dateIso: '2026-12-12',
     readTime: '8 min read',
     coverImage: '/assets/bharat_future_city_summit_venue.jpg',
     ogImage: 'https://skandhagroups.co.in/assets/bharat_future_city_summit_venue.jpg',
@@ -130,16 +289,178 @@ As the ₹9.70 lakh crore pipeline moves from MoUs into ground-level execution, 
     `
   },
   {
-    id: 'telangana-future-city-master-plan',
-    slug: 'telangana-future-city-kadthal-impact',
-    title: 'Telangana Future City Master Plan Ready: Singapore’s DP Architects Designs 1.80 Lakh Acre Mega City — What It Means for Open Plots on Srisailam Highway & Kadthal',
+    id: 'open-plots-near-future-city',
+    slug: 'open-plots-near-future-city',
+    title: 'Open Plots Near Future City | Bharat Future City Summit Day 1',
+    subtitle: 'CM A. Revanth Reddy, Defence Minister Rajnath Singh & Global Industry Leaders Launch Landmark Conclave at Bharat Future City — Accelerating South Hyderabad & Kadthal Open Plots Demand',
+    category: 'Telangana Future City & Global Summit',
+    categorySlug: 'telangana-future-city',
+    author: 'Skandha Research Desk',
+    authorRole: 'Economic & Plotted Corridor Analyst',
+    publishedDate: 'December 7, 2026',
+    dateIso: '2026-12-07',
+    readTime: '8 min read',
+    coverImage: '/assets/telangana_future_city_master_plan.jpg',
+    ogImage: 'https://skandhagroups.co.in/assets/telangana_future_city_master_plan.jpg',
+    tags: [
+      'Bharat Future City',
+      'Invest Telangana Global Summit 2026',
+      'Pledge and Plot',
+      'Future City Hyderabad',
+      'Telangana 2047',
+      'Srisailam Highway',
+      'Kadthal Open Plots',
+      'DTCP Approved',
+      'Skandha Groups',
+      'Brundavanam'
+    ],
+    keywords: 'skandhagroups, skandhagroups.co.in, Bharat Future City, Invest Telangana Global Summit 2026, Pledge and Plot, From Pledge to Product, Future City Hyderabad open plots, Telangana 2047 3 trillion economy, 13 new state policies telangana, kadthal open plots, srisailam highway open plots, dtcp approved plots kadthal, brundavanam kadthal, skandha groups',
+    featured: true,
+    excerpt: 'Day 1 (December 7, 2026) of the Invest Telangana Global Summit 2026 kicked off at Bharat Future City under the theme "Pledge and Plot". With 13 new state policies, 4,000+ delegates, The Deal Floor, and dedicated Bharat Future City urban planning sessions, explore what this means for Kadthal open plots.',
+    metaDescription: 'Day 1 of Invest Telangana Global Summit 2026 at Bharat Future City: "Pledge and Plot" theme, 13 new policies, 4,000 delegates, and impact on DTCP open plots in Kadthal on Srisailam Highway.',
+    highlights: [
+      'Day 1 Theme "Pledge and Plot" (Dec 7, 2026): Inaugural Plenary "From Pledge to Product" opened by CM A. Revanth Reddy, Union Defence Minister Rajnath Singh, Union Minister G. Kishan Reddy, Jharkhand CM Hemant Soren, and Deputy CM Mallu Bhatti Vikramarka.',
+      '13 New State Policies & Major Launches: Unveiling of 13 ease-of-doing-business policies, Telangana Thalli statue, Experience Telangana pavilion, Raksha Expo, and Gandhi Sarovar groundbreaking.',
+      'Direct Deal-Making Infrastructure: Features The Deal Floor (CEO-to-Minister tables), on-site G2B Clearance Desk, and B2B MoU Arenas across 6 halls (80,000+ sq meters) with 4,000 delegates and 1,000+ exhibitors.',
+      'Telangana 2047 Economic Roadmap: 52 sector sessions and 25 executive councils charting the path to a $1 Trillion economy by 2034 and $3 Trillion by 2047.',
+      'Bharat Future City & Kadthal Real Estate Boost: Dedicated urban planning, housing, AI, and semiconductor sessions reinforce Srisailam Highway (NH-765) and DTCP plots in Kadthal.'
+    ],
+    faqs: [
+      {
+        question: 'What is the theme of Day 1 at the Invest Telangana Global Summit 2026?',
+        answer: 'Day 1 carries the theme "Pledge and Plot", anchored by the Inaugural Plenary titled "From Pledge to Product" (10:30 AM – 1:00 PM) at Bharat Future City, Hyderabad.'
+      },
+      {
+        question: 'Which dignitaries and leaders attended the Day 1 inaugural ceremony?',
+        answer: 'Chief Minister A. Revanth Reddy officially opened the summit alongside Union Defence Minister Rajnath Singh, Union Minister G. Kishan Reddy, Jharkhand Chief Minister Hemant Soren, and Telangana Deputy CM Mallu Bhatti Vikramarka.'
+      },
+      {
+        question: 'How is the summit structured for real-time investor deal-making?',
+        answer: 'Rather than focusing only on speeches, the summit operates with The Deal Floor for direct CEO-to-Minister meetings, an on-site G2B (Government-to-Business) Desk for instant clearances with department heads, and dedicated B2B Meetings & MoU Arenas.'
+      },
+      {
+        question: 'What is the Telangana 2047 vision unveiled at Bharat Future City?',
+        answer: 'Under the "Ideas for Telangana 2047: Inclusive Growth" track, the state outlined its long-term roadmap to reach a $1 trillion economy by 2034 and a $3 trillion economy by 2047, powered by AI, semiconductors, data centres, solar energy, and Bharat Future City development.'
+      },
+      {
+        question: 'How does Bharat Future City Day 1 momentum benefit Kadthal plot buyers?',
+        answer: 'With dedicated sessions on Bharat Future City Development and Housing & Urban Planning, commercial and residential infrastructure along Srisailam Highway (NH-765) is entering rapid execution. DTCP and TS RERA approved plots in Kadthal—such as Brundavanam by Skandha Groups—offer freehold ownership just 15–20 minutes from the Future City hub.'
+      }
+    ],
+    content: `
+## Day 1 at Bharat Future City: "Pledge and Plot" Sets Telangana's Growth Engine in Motion
+
+The opening day of the **Invest Telangana Global Summit 2026** at **Bharat Future City, Hyderabad** carried the theme **"Pledge and Plot"**, immediately shifting gears from policy announcements to actionable industrial execution and plotted urban development.
+
+Running across **six massive exhibition halls spanning over 80,000 square meters**, the summit brought together approximately **4,000 registered delegates**—including global industrialists, institutional financial experts, and technology leaders—alongside **1,000+ exhibiting organizations**.
+
+---
+
+## 1. Inaugural Plenary ("From Pledge to Product") & Landmark Launches
+
+- **Key Dignitaries:** Chief Minister **A. Revanth Reddy** formally inaugurated the summit alongside Union Defence Minister **Rajnath Singh**, Union Minister **G. Kishan Reddy**, Jharkhand Chief Minister **Hemant Soren**, and Telangana Deputy Chief Minister **Mallu Bhatti Vikramarka**.
+- **13 New State Policies Unveiled:** CM Revanth Reddy rolled out **13 new progressive state policies** specifically designed to streamline ease of doing business, accelerate clearances, and incentivize high-value sectoral growth.
+- **Historic Ceremonies & Groundbreaking:** Day 1 also witnessed the unveiling of the **Telangana Thalli statue**, the inauguration of the **'Experience Telangana' pavilion** and **Raksha Expo**, and the groundbreaking ceremony for the **Gandhi Sarovar project**.
+
+---
+
+## 2. Built for Execution: The Deal Floor, G2B Desk & MoU Arenas
+
+| Investor Format | Purpose & On-Site Execution |
+| :--- | :--- |
+| **The Deal Floor** | A dedicated **CEO-to-Minister** meeting space where global investors and state decision-makers sit across the same table to finalize investment commitments. |
+| **G2B (Government-to-Business) Desk** | An integrated on-site clearance and query desk allowing investors to interact directly with respective state department heads under one roof. |
+| **B2B Meetings & MoU Arenas** | Dedicated parallel zones running continuously for signing **Memorandums of Understanding (MoUs)** and conducting bilateral business networking. |
+
+---
+
+## 3. Five Main Halls & The $3 Trillion Telangana 2047 Roadmap
+
+Across **52 sector sessions and 25 executive councils** running across five specialized halls (*Engines of Telangana*, *The Wider Economy*, *Telangana Climate Conclave*, *Social Sector Forum*, and *The Telangana Stack*), sessions covered **Semiconductors & AI**, **Bharat Future City Development**, **Solar & Green Power**, **"Global Capital, Local Ground"**, and **"Ideas for Telangana 2047: Inclusive Growth"** ($1 trillion by 2034, $3 trillion by 2047).
+
+---
+
+## 4. What "Pledge and Plot" Means for Kadthal Real Estate
+
+As global corporations finalize MoUs on The Deal Floor for AI, semiconductor, defence, and life sciences campuses inside Bharat Future City, residential demand radiates immediately along **Srisailam Highway (NH-765)** toward **Kadthal**—where **Brundavanam by Skandha Groups** offers DTCP (**TLP NO. 87/2024/H**) and TS RERA (**PO2400009081**) approved freehold open plots just 15–20 minutes away.
+    `
+  },
+  {
+    id: 'kadthal-open-plots-for-sale',
+    slug: 'kadthal-open-plots-for-sale',
+    title: 'Kadthal Open Plots for Sale | Telangana Rising Global Summit 2026',
+    subtitle: 'Landmark Global Conclave Across 500 Acres in Bharat Future City Unlocks Historic Real Estate Appreciation Along Srisailam Highway (NH-765)',
+    category: 'Telangana Future City & Global Summit',
+    categorySlug: 'telangana-future-city',
+    author: 'Skandha Research Desk',
+    authorRole: 'Economic & Plotted Corridor Analyst',
+    publishedDate: 'November 26, 2026',
+    dateIso: '2026-11-26',
+    readTime: '7 min read',
+    coverImage: '/assets/telangana_rising_global_summit_2026.jpg',
+    ogImage: 'https://skandhagroups.co.in/assets/telangana_rising_global_summit_2026.jpg',
+    tags: [
+      'Telangana Rising Global Summit 2026',
+      'Bharat Future City',
+      'Future City Hyderabad',
+      'Invest Telangana',
+      'Srisailam Highway',
+      'Kadthal Plots',
+      'DTCP Approved',
+      'Skandha Group',
+      'Brundavanam'
+    ],
+    keywords: 'skandhagroups, skandhagroups.co.in, Telangana Rising Global Summit 2026, Bharat Future City, Invest Telangana, Telangana Future City Global Summit, 300000 crores investment telangana, future city open plots, srisailam highway open plots, kadthal open plots, dtcp approved plots kadthal, brundavanam kadthal, skandha groups',
+    featured: true,
+    excerpt: 'Telangana Rising Global Summit 2026 across 500 acres in Bharat Future City brings together 50 global companies, 44 international delegations, and massive real estate appreciation for DTCP approved open plots in Kadthal along Srisailam Highway.',
+    metaDescription: 'Telangana Rising Global Summit 2026 at Bharat Future City: 500-acre international summit campus, 50 global companies, and real estate appreciation for DTCP plots in Kadthal on Srisailam Highway.',
+    highlights: [
+      'Colossal 500-Acre Venue: 2,000-delegate Grand Plenary Hall, 6 specialized session halls, MVIP lounge, video tunnel exhibits, and 10,000 police security.',
+      '50 Global & National Conglomerates: 14 initial MoUs and 36 final-stage agreements across AI, Life Sciences, Aerospace, and Green Energy.',
+      'Global Representation: Over 44 nations sending official delegations across 27 high-impact plenary, tech, and economic sessions.',
+      'Kadthal Real Estate Inflection: Located 15–20 minutes from Bharat Future City, DTCP approved plots in Kadthal (Brundavanam by Skandha Groups) offer strong capital appreciation.'
+    ],
+    faqs: [
+      {
+        question: 'What is the Telangana Rising Global Summit 2026?',
+        answer: 'The Telangana Rising Global Summit 2026 is the Government of Telangana’s flagship international investment conclave themed "Invest Telangana", bringing together global corporations, heads of state, diplomats, and investors at Bharat Future City.'
+      },
+      {
+        question: 'How does the summit at Bharat Future City impact land prices in Kadthal?',
+        answer: 'Kadthal is situated directly along Srisailam Highway (NH-765) just 15 to 20 minutes from the 500-acre summit venue, driving rising demand for freehold residential plots like Brundavanam by Skandha Groups.'
+      }
+    ],
+    content: `
+## A Defining Moment for South Hyderabad: Telangana Rising Global Summit 2026
+
+Under the theme **"Invest Telangana"** and motto **"Growing Together, Leading Tomorrow"**, the **Telangana Rising Global Summit 2026** hosted at **Bharat Future City (The Fourth City)** across **500 acres** marks South Hyderabad's emergence as a premier technology, life sciences, and green manufacturing hub.
+
+---
+
+## Inside the 500-Acre Summit Campus at Bharat Future City
+
+- **2,000-Capacity Grand Plenary Arena** and **6 Specialized Thematic Session Halls**
+- **50 Global & National Conglomerates** and delegations from **44 Nations** across **27 Thematic Panels**
+- **Cultural & Tech Highlights:** Monumental **Telangana Thalli statue**, AI humanoid receptionists, and the state’s **Carbon Credits** vision document.
+
+---
+
+## Why Kadthal Benefits Directly
+
+Positioned just **15–20 minutes** along **Srisailam Highway (NH-765)** with rapid access to **ORR Exit 14**, **RGIA Airport**, and the **Regional Ring Road (RRR)**, **Brundavanam in Kadthal** (DTCP **TLP NO. 87/2024/H** | TS RERA **PO2400009081**) provides clear-title freehold villa plots with 40ft & 33ft blacktop roads and immediate spot registration.
+    `
+  },
+  {
+    id: 'telangana-future-city-plots',
+    slug: 'telangana-future-city-plots',
+    title: 'Telangana Future City Plots | 1.80 Lakh Acre Master Plan (Kadthal)',
     subtitle: '71 Revenue Villages, 867 Sq Km, 4,000-Acre Life Sciences Hub, and FCDA Zonal Blueprint Announced: Why Early Investors in Kadthal DTCP Plots Are Positioned for Exponential Returns',
     category: 'Telangana Future City & Srisailam Highway',
     categorySlug: 'telangana-future-city',
     author: 'Skandha Research Desk',
     authorRole: 'Infrastructure & Real Estate Analyst',
-    publishedDate: 'December 18, 2026',
-    dateIso: '2026-12-18',
+    publishedDate: 'November 14, 2026',
+    dateIso: '2026-11-14',
     readTime: '8 min read',
     coverImage: '/assets/telangana_future_city_master_plan.jpg',
     ogImage: 'https://skandhagroups.co.in/assets/telangana_future_city_master_plan.jpg',
@@ -285,16 +606,16 @@ Once the groundbreaking ceremonies and FCDA infrastructure tenders are awarded, 
     `
   },
   {
-    id: 'srisailam-highway-investment',
-    slug: 'srisailam-highway-real-estate-investment',
-    title: 'Srisailam Highway (NH-765): The Epicenter of Hyderabad’s High-Growth Plotted Real Estate & Future City',
+    id: 'srisailam-highway-open-plots',
+    slug: 'srisailam-highway-open-plots',
+    title: 'Srisailam Highway Open Plots | Plots Near Regional Ring Road & Airport',
     subtitle: 'Strategic Airport Connectivity, 4-Lane Expansion, and Regional Growth Make NH-765 Hyderabad’s Premier Plotted Investment Corridor',
     category: 'Srisailam Highway & Future City',
     categorySlug: 'srisailam-highway-future-city',
     author: 'Skandha Research Desk',
     authorRole: 'Real Estate Analyst',
-    publishedDate: 'December 14, 2026',
-    dateIso: '2026-12-14',
+    publishedDate: 'November 2, 2026',
+    dateIso: '2026-11-02',
     readTime: '7 min read',
     coverImage: '/assets/brundavanam_boulevard.webp',
     ogImage: 'https://skandhagroups.co.in/assets/brundavanam_boulevard.webp',
@@ -381,16 +702,16 @@ For investors seeking secure, high-yield land assets, **Brundavanam at Kadthal**
     `
   },
   {
-    id: 'kadthal-plotted-corridor',
-    slug: 'kadthal-residential-open-plots-guide',
-    title: 'Open Plots in Kadthal: Why Kadthal is the Premier Destination for DTCP Approved Villa Plots',
+    id: 'open-plots-in-kadthal',
+    slug: 'open-plots-in-kadthal',
+    title: 'Open Plots in Kadthal | Open Plots Near By Kadthal (DTCP Approved)',
     subtitle: 'Elevated Geography, Spiritual Charm & Srisailam Highway (NH-765) Connectivity Make Kadthal Open Plots for Sale Ideal Near Future City',
     category: 'Kadthal Open Plots',
     categorySlug: 'kadthal-open-plots',
     author: 'Skandha Field Research',
     authorRole: 'Regional Property Specialist',
-    publishedDate: 'December 11, 2026',
-    dateIso: '2026-12-11',
+    publishedDate: 'November 6, 2026',
+    dateIso: '2026-11-06',
     readTime: '6 min read',
     coverImage: '/assets/brundavanam_maisigandi_temple.webp',
     ogImage: 'https://skandhagroups.co.in/assets/brundavanam_maisigandi_temple.webp',

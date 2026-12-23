@@ -73,11 +73,15 @@ function PublicLayout({ settings }) {
           <Route path="/brundavanam" element={<ProjectPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
           <Route path="/blogs" element={<BlogsPage settings={settings} />} />
-          <Route path="/blogs/sagar-highway-open-plots-growth" element={<Navigate to="/blogs/srisailam-highway-real-estate-investment" replace />} />
-          <Route path="/blogs/dtcp-approved-plots-telangana-guide" element={<Navigate to="/blogs/kadthal-residential-open-plots-guide" replace />} />
-          <Route path="/blogs/skandha-group-brundavanam-real-estate-vision" element={<Navigate to="/blogs/kadthal-residential-open-plots-guide" replace />} />
-          <Route path="/blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city" element={<Navigate to="/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore" replace />} />
-          <Route path="/blogs/telangana-rising-global-summit-2026-future-city" element={<Navigate to="/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore" replace />} />
+          <Route path="/blogs/sagar-highway-open-plots-growth" element={<Navigate to="/blogs/srisailam-highway-open-plots" replace />} />
+          <Route path="/blogs/dtcp-approved-plots-telangana-guide" element={<Navigate to="/blogs/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/skandha-group-brundavanam-real-estate-vision" element={<Navigate to="/blogs/open-plots-in-kadthal" replace />} />
+          <Route path="/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore" element={<Navigate to="/blogs/future-city-open-plots" replace />} />
+          <Route path="/blogs/invest-telangana-global-summit-2026-day-1-bharat-future-city" element={<Navigate to="/blogs/open-plots-near-future-city" replace />} />
+          <Route path="/blogs/telangana-rising-global-summit-2026-future-city" element={<Navigate to="/blogs/kadthal-open-plots-for-sale" replace />} />
+          <Route path="/blogs/telangana-future-city-kadthal-impact" element={<Navigate to="/blogs/telangana-future-city-plots" replace />} />
+          <Route path="/blogs/srisailam-highway-real-estate-investment" element={<Navigate to="/blogs/srisailam-highway-open-plots" replace />} />
+          <Route path="/blogs/kadthal-residential-open-plots-guide" element={<Navigate to="/blogs/open-plots-in-kadthal" replace />} />
           {/* Consolidate programmatic doorway slugs into primary pillar landing pages */}
           <Route path="/blogs/open-plots-near-future-city" element={<Navigate to="/open-plots-near-future-city" replace />} />
           <Route path="/blogs/future-city-open-plots" element={<Navigate to="/open-plots-near-future-city" replace />} />

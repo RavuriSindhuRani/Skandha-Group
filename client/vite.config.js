@@ -25,10 +25,14 @@ const SPA_ROUTES = [
   'about',
   'contact',
   'blogs',
-  'blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore',
-  'blogs/telangana-future-city-kadthal-impact',
-  'blogs/srisailam-highway-real-estate-investment',
-  'blogs/kadthal-residential-open-plots-guide',
+  'blogs/plots-near-regional-ring-road-kadthal',
+  'blogs/dtcp-approved-plots-in-kadthal',
+  'blogs/future-city-open-plots',
+  'blogs/open-plots-near-future-city',
+  'blogs/kadthal-open-plots-for-sale',
+  'blogs/telangana-future-city-plots',
+  'blogs/srisailam-highway-open-plots',
+  'blogs/open-plots-in-kadthal',
   'admin',
   'admin/login',
   'admin/plots',
@@ -221,95 +225,147 @@ const STATIC_SEO_CONFIG = {
       { name: 'Blogs & Insights', item: `${BASE_URL}/blogs/` }
     ]
   },
-  'blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore': {
-    title: 'Invest Telangana Global Summit 2026 Wraps Up: ₹9.70 Lakh Crore & 3.1 Lakh Jobs | Skandha Groups',
+  'blogs/plots-near-regional-ring-road-kadthal': {
+    title: 'Plots Near Regional Ring Road | Kadthal & Srisailam Highway Growth | Skandha Groups',
+    description: 'Explore plots near Regional Ring Road (RRR) in Kadthal on Srisailam Highway. Learn how RRR, Shamshabad Airport & Bharat Future City drive demand for DTCP approved villa plots at Brundavanam.',
+    keywords: 'skandhagroups, skandhagroups.co.in, plots near regional ring road, rrr hyderabad plots, kadthal plots price, villa plots in kadthal, open plots near shamshabad airport, open plots in kadthal, srisailam highway open plots, dtcp approved plots in kadthal, brundavanam kadthal, skandha groups',
+    canonical: `${BASE_URL}/blogs/plots-near-regional-ring-road-kadthal/`,
+    ogImage: `${BASE_URL}/assets/route_map.webp`,
+    robots: 'index, follow',
+    breadcrumbs: [
+      { name: 'Home', item: `${BASE_URL}/` },
+      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
+      { name: 'Plots Near Regional Ring Road', item: `${BASE_URL}/blogs/plots-near-regional-ring-road-kadthal/` }
+    ]
+  },
+  'blogs/dtcp-approved-plots-in-kadthal': {
+    title: 'DTCP Approved Plots in Kadthal | Spot Registration & RERA Guide | Skandha Groups',
+    description: 'Buyer guide to DTCP approved plots in Kadthal (TLP No. 87/2024/H) and TS RERA (PO2400009081). Verify clear title, spot registration, and bank loan eligibility at Brundavanam.',
+    keywords: 'skandhagroups, skandhagroups.co.in, dtcp approved plots in kadthal, ts rera approved plots kadthal, open plots in kadthal, kadthal open plots for sale, spot registration open plots kadthal, 100% vasthu compliant open plots, tlp no 87/2024/h, po2400009081, brundavanam kadthal, skandha groups',
+    canonical: `${BASE_URL}/blogs/dtcp-approved-plots-in-kadthal/`,
+    ogImage: `${BASE_URL}/assets/about_venture_entrance.webp`,
+    robots: 'index, follow',
+    breadcrumbs: [
+      { name: 'Home', item: `${BASE_URL}/` },
+      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
+      { name: 'DTCP Approved Plots in Kadthal', item: `${BASE_URL}/blogs/dtcp-approved-plots-in-kadthal/` }
+    ]
+  },
+  'blogs/future-city-open-plots': {
+    title: 'Future City Open Plots | Invest Telangana Global Summit ₹9.70 Lakh Crore | Skandha Groups',
     description: 'Invest Telangana Global Summit 2026 at Bharat Future City concluded with ₹9.70 lakh crore commitments across 304 agreements and ~3.1 lakh jobs. See the full breakdown & Kadthal plots impact.',
     keywords: 'skandhagroups, skandhagroups.co.in, Invest Telangana Global Summit 2026, 9.70 lakh crore investment telangana, 9.7 trillion telangana summit, Bharat Future City, 3.1 lakh jobs telangana, Sreekaram program telangana, Data Centres 4.30 lakh crore telangana, kadthal open plots, srisailam highway open plots, dtcp approved plots kadthal, brundavanam kadthal, skandha groups',
-    canonical: `${BASE_URL}/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore/`,
+    canonical: `${BASE_URL}/blogs/future-city-open-plots/`,
     ogImage: `${BASE_URL}/assets/bharat_future_city_summit_venue.jpg`,
     robots: 'index, follow',
     breadcrumbs: [
       { name: 'Home', item: `${BASE_URL}/` },
       { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Global Summit 2026 Wrap-Up: ₹9.70L Cr', item: `${BASE_URL}/blogs/invest-telangana-global-summit-2026-wrap-up-9-7-lakh-crore/` }
+      { name: 'Global Summit 2026 Wrap-Up: ₹9.70L Cr', item: `${BASE_URL}/blogs/future-city-open-plots/` }
     ]
   },
-  'blogs/srisailam-highway-real-estate-investment': {
-    title: 'Srisailam Highway (NH-765) Real Estate Investment & Open Plots | Skandha Groups',
-    description: 'Discover why Srisailam Highway (NH-765) connecting Shamshabad Airport, Kadthal & Telangana Future City is Hyderabad’s premier plotted corridor. High ROI DTCP plots.',
-    keywords: 'skandhagroups, skandhagroups.co.in, srisailam highway open plots, open plots in srisailam highway, srisailam highway real estate investment, dtcp approved plots srisailam highway, plots near shamshabad airport, plots near rrr hyderabad kadthal, sresailam high way open plots, future city open plots srisailam highway, open plots near future city hyderabad, Skandha Groups, Skandha Group, brundavanam kadthal',
-    canonical: `${BASE_URL}/blogs/srisailam-highway-real-estate-investment/`,
-    ogImage: `${BASE_URL}/assets/brundavanam_boulevard.webp`,
-    robots: 'index, follow',
-    breadcrumbs: [
-      { name: 'Home', item: `${BASE_URL}/` },
-      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Srisailam Highway', item: `${BASE_URL}/blogs/srisailam-highway-real-estate-investment/` }
-    ]
-  },
-  'blogs/telangana-future-city-kadthal-impact': {
-    title: 'Telangana Future City Master Plan Ready (DP Architects Singapore) | Kadthal Open Plots Impact | Skandha Groups',
-    description: 'Singapore DP Architects finalizes 1.80 lakh acre master plan for Telangana Future City across 71 villages. Discover the massive real estate appreciation in Kadthal on Srisailam Highway with DTCP approved open plots by Skandha Groups.',
-    keywords: 'skandhagroups, skandhagroups.co.in, telangana future city kadthal impact, telangana future city master plan skandha, dp architects singapore future city hyderabad, future city development authority kadthal, open plots near future city hyderabad, future city open plots srisailam highway, telangana future city 1.80 lakh acres master plan, open plots in srisailam highway, sresailam high way, kadthal open plots, open plots in kadthal, DTCP approved plots Kadthal, Skandha Group, Skandha Groups, Brundavanam Kadthal, TS RERA approved plots, plots near shamshabad airport, 4000 acres life sciences hub, 2477 acres residential zone',
-    canonical: `${BASE_URL}/blogs/telangana-future-city-kadthal-impact/`,
+  'blogs/open-plots-near-future-city': {
+    title: 'Open Plots Near Future City | Bharat Future City Summit Day 1 | Skandha Groups',
+    description: 'Day 1 of Invest Telangana Global Summit 2026 at Bharat Future City: "Pledge and Plot" theme, 13 new policies, 4,000 delegates, $3 trillion 2047 roadmap, and impact on DTCP open plots in Kadthal.',
+    keywords: 'skandhagroups, skandhagroups.co.in, Bharat Future City, Invest Telangana Global Summit 2026, Pledge and Plot, From Pledge to Product, Future City Hyderabad open plots, Telangana 2047 3 trillion economy, 13 new state policies telangana, kadthal open plots, srisailam highway open plots, dtcp approved plots kadthal, brundavanam kadthal, skandha groups',
+    canonical: `${BASE_URL}/blogs/open-plots-near-future-city/`,
     ogImage: `${BASE_URL}/assets/telangana_future_city_master_plan.jpg`,
     robots: 'index, follow',
     breadcrumbs: [
       { name: 'Home', item: `${BASE_URL}/` },
       { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Future City Master Plan', item: `${BASE_URL}/blogs/telangana-future-city-kadthal-impact/` }
+      { name: 'Bharat Future City Summit Day 1', item: `${BASE_URL}/blogs/open-plots-near-future-city/` }
     ]
   },
-  'blogs/kadthal-residential-open-plots-guide': {
-    title: 'Open Plots in Kadthal | DTCP & TS RERA Approved Villa Plots | Skandha Groups',
+  'blogs/kadthal-open-plots-for-sale': {
+    title: 'Kadthal Open Plots for Sale | Telangana Rising Global Summit 2026 | Skandha Groups',
+    description: 'Telangana Rising Global Summit 2026 at Bharat Future City across 500 acres. 50 global companies, and major real estate appreciation for DTCP plots in Kadthal on Srisailam Highway.',
+    keywords: 'skandhagroups, skandhagroups.co.in, Telangana Rising Global Summit 2026, Bharat Future City, Invest Telangana, Telangana Future City Global Summit, future city open plots, srisailam highway open plots, kadthal open plots, dtcp approved plots kadthal, brundavanam kadthal, skandha groups',
+    canonical: `${BASE_URL}/blogs/kadthal-open-plots-for-sale/`,
+    ogImage: `${BASE_URL}/assets/telangana_rising_global_summit_2026.jpg`,
+    robots: 'index, follow',
+    breadcrumbs: [
+      { name: 'Home', item: `${BASE_URL}/` },
+      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
+      { name: 'Telangana Rising Global Summit 2026', item: `${BASE_URL}/blogs/kadthal-open-plots-for-sale/` }
+    ]
+  },
+  'blogs/srisailam-highway-open-plots': {
+    title: 'Srisailam Highway Open Plots | Plots Near Regional Ring Road & Airport | Skandha Groups',
+    description: 'Discover why Srisailam Highway (NH-765) connecting Shamshabad Airport, Kadthal & Telangana Future City is Hyderabad’s premier plotted corridor. High ROI DTCP plots.',
+    keywords: 'skandhagroups, skandhagroups.co.in, srisailam highway open plots, open plots in srisailam highway, srisailam highway real estate investment, dtcp approved plots srisailam highway, plots near shamshabad airport, plots near rrr hyderabad kadthal, sresailam high way open plots, future city open plots srisailam highway, open plots near future city hyderabad, Skandha Groups, Skandha Group, brundavanam kadthal',
+    canonical: `${BASE_URL}/blogs/srisailam-highway-open-plots/`,
+    ogImage: `${BASE_URL}/assets/brundavanam_boulevard.webp`,
+    robots: 'index, follow',
+    breadcrumbs: [
+      { name: 'Home', item: `${BASE_URL}/` },
+      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
+      { name: 'Srisailam Highway', item: `${BASE_URL}/blogs/srisailam-highway-open-plots/` }
+    ]
+  },
+  'blogs/telangana-future-city-plots': {
+    title: 'Telangana Future City Plots | 1.80 Lakh Acre Master Plan (Kadthal) | Skandha Groups',
+    description: 'Singapore DP Architects finalizes 1.80 lakh acre master plan for Telangana Future City across 71 villages. Discover the massive real estate appreciation in Kadthal on Srisailam Highway with DTCP approved open plots by Skandha Groups.',
+    keywords: 'skandhagroups, skandhagroups.co.in, telangana future city kadthal impact, telangana future city master plan skandha, dp architects singapore future city hyderabad, future city development authority kadthal, open plots near future city hyderabad, future city open plots srisailam highway, telangana future city 1.80 lakh acres master plan, open plots in srisailam highway, sresailam high way, kadthal open plots, open plots in kadthal, DTCP approved plots Kadthal, Skandha Group, Skandha Groups, Brundavanam Kadthal, TS RERA approved plots, plots near shamshabad airport, 4000 acres life sciences hub, 2477 acres residential zone',
+    canonical: `${BASE_URL}/blogs/telangana-future-city-plots/`,
+    ogImage: `${BASE_URL}/assets/telangana_future_city_master_plan.jpg`,
+    robots: 'index, follow',
+    breadcrumbs: [
+      { name: 'Home', item: `${BASE_URL}/` },
+      { name: 'Blogs', item: `${BASE_URL}/blogs/` },
+      { name: 'Future City Master Plan', item: `${BASE_URL}/blogs/telangana-future-city-plots/` }
+    ]
+  },
+  'blogs/open-plots-in-kadthal': {
+    title: 'Open Plots in Kadthal | Open Plots Near By Kadthal (DTCP Approved) | Skandha Groups',
     description: 'Buy DTCP & TS RERA approved open plots in Kadthal, Hyderabad. Discover Kadthal open plots for sale near Maisigandi Temple on Srisailam Highway, DTCP approvals, and plot prices at Brundavanam by Skandha Groups.',
     keywords: 'skandhagroups, skandhagroups.co.in, open plots in kadthal, open plots near by kadthal, kadthal open plots for sale, dtcp approved plots in kadthal, kadthal open plots, brundavanam kadthal, residential plots for sale in kadthal hyderabad, gated community villa plots kadthal maisigandi, plots near maisigandi temple kadthal, open plots near future city, srisailam highway open plots, tlp no 87/2024/h, ts rera po2400009081, 100% vasthu compliant open plots kadthal, spot registration open plots, Skandha Groups, Skandha Group',
-    canonical: `${BASE_URL}/blogs/kadthal-residential-open-plots-guide/`,
+    canonical: `${BASE_URL}/blogs/open-plots-in-kadthal/`,
     ogImage: `${BASE_URL}/assets/brundavanam_maisigandi_temple.webp`,
     robots: 'index, follow',
     breadcrumbs: [
       { name: 'Home', item: `${BASE_URL}/` },
       { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Open Plots in Kadthal Guide', item: `${BASE_URL}/blogs/kadthal-residential-open-plots-guide/` }
+      { name: 'Open Plots in Kadthal Guide', item: `${BASE_URL}/blogs/open-plots-in-kadthal/` }
     ]
   },
   'blogs/dtcp-approved-plots-telangana-guide': {
     title: 'DTCP vs Non-Approved Layouts: Buyer’s Guide to Safe Plot Investment | Skandha Group',
     description: 'Essential legal guide on DTCP and TS RERA approved open plots in Telangana. Understand 15% mortgage release rules, road width requirements, and spot registration.',
     keywords: 'dtcp approved, DTCP approved plots, dtcp approved open plots in kadthal, TS RERA approved plots, TLP NO 87/2024/H, PO2400009081, safe plot investment telangana, spot registration plots, clear title plots hyderabad, 15 percent mortgage plot rules, Skandha groups',
-    canonical: `${BASE_URL}/blogs/kadthal-residential-open-plots-guide/`,
+    canonical: `${BASE_URL}/blogs/open-plots-in-kadthal/`,
     ogImage: `${BASE_URL}/assets/about_venture_entrance.webp`,
     robots: 'index, follow',
     breadcrumbs: [
       { name: 'Home', item: `${BASE_URL}/` },
       { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'DTCP Guide', item: `${BASE_URL}/blogs/kadthal-residential-open-plots-guide/` }
+      { name: 'DTCP Guide', item: `${BASE_URL}/blogs/open-plots-in-kadthal/` }
     ]
   },
   'blogs/skandha-group-brundavanam-real-estate-vision': {
     title: 'Building Trust in Real Estate: Skandha Group Commitment in Kadthal | Skandha Group',
     description: 'Learn how Skandha Group sets the benchmark with 100% legal clarity, interactive digital plot viewer, and the flagship Brundavanam gated community in Kadthal.',
     keywords: 'skandha groups, skanda group, skandha group hyderabad, skandha group kadthal, brundavanam skandha group, real estate developers in kadthal, trusted plot builders hyderabad, hastinapuram skandha group, gated community plots kadthal, DTCP approved open plots',
-    canonical: `${BASE_URL}/blogs/kadthal-residential-open-plots-guide/`,
+    canonical: `${BASE_URL}/blogs/open-plots-in-kadthal/`,
     ogImage: `${BASE_URL}/assets/about_crest_bg.webp`,
     robots: 'index, follow',
     breadcrumbs: [
       { name: 'Home', item: `${BASE_URL}/` },
       { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Skandha Group', item: `${BASE_URL}/blogs/kadthal-residential-open-plots-guide/` }
+      { name: 'Skandha Group', item: `${BASE_URL}/blogs/open-plots-in-kadthal/` }
     ]
   },
   'blogs/sagar-highway-open-plots-growth': {
     title: 'Real Estate Boom Along Sagar Highway: Hub for Plotted Growth | Skandha Group',
     description: 'Discover the real estate potential along Nagarjuna Sagar Highway (NH-565), its link roads to Srisailam Highway & Kadthal, and high-return open plot opportunities.',
     keywords: 'sagar highway, nagarjuna sagar highway, sagar highway open plots, open plots near sagar highway, NH-565 plots, ibrahimpatnam open plots, kadthal sagar highway link road, affordable open plots hyderabad, east hyderabad real estate, Skandha groups',
-    canonical: `${BASE_URL}/blogs/srisailam-highway-real-estate-investment/`,
+    canonical: `${BASE_URL}/blogs/srisailam-highway-open-plots/`,
     ogImage: `${BASE_URL}/assets/route_map.webp`,
     robots: 'index, follow',
     breadcrumbs: [
       { name: 'Home', item: `${BASE_URL}/` },
       { name: 'Blogs', item: `${BASE_URL}/blogs/` },
-      { name: 'Sagar Highway', item: `${BASE_URL}/blogs/srisailam-highway-real-estate-investment/` }
+      { name: 'Sagar Highway', item: `${BASE_URL}/blogs/srisailam-highway-open-plots/` }
     ]
   }
 };
